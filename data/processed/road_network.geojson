@@ -1,0 +1,2489 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-001",
+        "name": "Jinnah Avenue",
+        "highway": "trunk",
+        "start": "Karachi Airport",
+        "end": "Malir Halt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1607,
+            24.9068
+          ],
+          [
+            67.1746,
+            24.8844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-001-REV",
+        "name": "Jinnah Avenue",
+        "highway": "trunk",
+        "start": "Malir Halt",
+        "end": "Karachi Airport"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1746,
+            24.8844
+          ],
+          [
+            67.1607,
+            24.9068
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-002",
+        "name": "Malir Road",
+        "highway": "primary",
+        "start": "Malir Halt",
+        "end": "Malir"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1746,
+            24.8844
+          ],
+          [
+            67.1985,
+            24.8716
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-002-REV",
+        "name": "Malir Road",
+        "highway": "primary",
+        "start": "Malir",
+        "end": "Malir Halt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1985,
+            24.8716
+          ],
+          [
+            67.1746,
+            24.8844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-003",
+        "name": "Quaidabad Road",
+        "highway": "primary",
+        "start": "Malir",
+        "end": "Landhi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1985,
+            24.8716
+          ],
+          [
+            67.1774,
+            24.8352
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-003-REV",
+        "name": "Quaidabad Road",
+        "highway": "primary",
+        "start": "Landhi",
+        "end": "Malir"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1774,
+            24.8352
+          ],
+          [
+            67.1985,
+            24.8716
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-004",
+        "name": "Korangi Road",
+        "highway": "primary",
+        "start": "Landhi",
+        "end": "Korangi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1774,
+            24.8352
+          ],
+          [
+            67.1404,
+            24.8207
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-004-REV",
+        "name": "Korangi Road",
+        "highway": "primary",
+        "start": "Korangi",
+        "end": "Landhi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1404,
+            24.8207
+          ],
+          [
+            67.1774,
+            24.8352
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-005",
+        "name": "Port Qasim Road",
+        "highway": "trunk",
+        "start": "Korangi",
+        "end": "Port Qasim"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1404,
+            24.8207
+          ],
+          [
+            67.21,
+            24.79
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-005-REV",
+        "name": "Port Qasim Road",
+        "highway": "trunk",
+        "start": "Port Qasim",
+        "end": "Korangi"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.21,
+            24.79
+          ],
+          [
+            67.1404,
+            24.8207
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-006",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Malir Halt",
+        "end": "Drigh Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1746,
+            24.8844
+          ],
+          [
+            67.1262,
+            24.8863
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-006-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Drigh Road",
+        "end": "Malir Halt"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1262,
+            24.8863
+          ],
+          [
+            67.1746,
+            24.8844
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-007",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Drigh Road",
+        "end": "Karsaz"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1262,
+            24.8863
+          ],
+          [
+            67.099,
+            24.8778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-007-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Karsaz",
+        "end": "Drigh Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.099,
+            24.8778
+          ],
+          [
+            67.1262,
+            24.8863
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-008",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Karsaz",
+        "end": "Shahrah-e-Faisal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.099,
+            24.8778
+          ],
+          [
+            67.0864,
+            24.869
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-008-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Shahrah-e-Faisal",
+        "end": "Karsaz"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0864,
+            24.869
+          ],
+          [
+            67.099,
+            24.8778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-009",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Shahrah-e-Faisal",
+        "end": "FTC"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0864,
+            24.869
+          ],
+          [
+            67.0496,
+            24.8591
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-009-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "FTC",
+        "end": "Shahrah-e-Faisal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0496,
+            24.8591
+          ],
+          [
+            67.0864,
+            24.869
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-010",
+        "name": "Shahrah-e-Faisal",
+        "highway": "primary",
+        "start": "FTC",
+        "end": "Saddar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0496,
+            24.8591
+          ],
+          [
+            67.0308,
+            24.8596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-010-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "primary",
+        "start": "Saddar",
+        "end": "FTC"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0308,
+            24.8596
+          ],
+          [
+            67.0496,
+            24.8591
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-011",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Saddar",
+        "end": "Numaish"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0308,
+            24.8596
+          ],
+          [
+            67.0364,
+            24.8731
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-011-REV",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Numaish",
+        "end": "Saddar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0364,
+            24.8731
+          ],
+          [
+            67.0308,
+            24.8596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-012",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Saddar",
+        "end": "M.A. Jinnah Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0308,
+            24.8596
+          ],
+          [
+            67.0209,
+            24.8632
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-012-REV",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "M.A. Jinnah Road",
+        "end": "Saddar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0209,
+            24.8632
+          ],
+          [
+            67.0308,
+            24.8596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-013",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "M.A. Jinnah Road",
+        "end": "Burns Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0209,
+            24.8632
+          ],
+          [
+            67.015,
+            24.8581
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-013-REV",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Burns Road",
+        "end": "M.A. Jinnah Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.015,
+            24.8581
+          ],
+          [
+            67.0209,
+            24.8632
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-014",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "M.A. Jinnah Road",
+        "end": "Numaish"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0209,
+            24.8632
+          ],
+          [
+            67.0364,
+            24.8731
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-014-REV",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Numaish",
+        "end": "M.A. Jinnah Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0364,
+            24.8731
+          ],
+          [
+            67.0209,
+            24.8632
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-015",
+        "name": "I.I. Chundrigar Road",
+        "highway": "primary",
+        "start": "Burns Road",
+        "end": "Merewether Tower"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.015,
+            24.8581
+          ],
+          [
+            66.9974,
+            24.8489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-015-REV",
+        "name": "I.I. Chundrigar Road",
+        "highway": "primary",
+        "start": "Merewether Tower",
+        "end": "Burns Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9974,
+            24.8489
+          ],
+          [
+            67.015,
+            24.8581
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-016",
+        "name": "Clifton Road",
+        "highway": "primary",
+        "start": "Merewether Tower",
+        "end": "Clifton"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9974,
+            24.8489
+          ],
+          [
+            67.0262,
+            24.8191
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-016-REV",
+        "name": "Clifton Road",
+        "highway": "primary",
+        "start": "Clifton",
+        "end": "Merewether Tower"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0262,
+            24.8191
+          ],
+          [
+            66.9974,
+            24.8489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-017",
+        "name": "Mauripur Road",
+        "highway": "trunk",
+        "start": "Merewether Tower",
+        "end": "Lyari"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9974,
+            24.8489
+          ],
+          [
+            66.9983,
+            24.8644
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-017-REV",
+        "name": "Mauripur Road",
+        "highway": "trunk",
+        "start": "Lyari",
+        "end": "Merewether Tower"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9983,
+            24.8644
+          ],
+          [
+            66.9974,
+            24.8489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-018",
+        "name": "Clifton Road",
+        "highway": "primary",
+        "start": "Clifton",
+        "end": "Teen Talwar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0262,
+            24.8191
+          ],
+          [
+            67.0336,
+            24.8336
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-018-REV",
+        "name": "Clifton Road",
+        "highway": "primary",
+        "start": "Teen Talwar",
+        "end": "Clifton"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0336,
+            24.8336
+          ],
+          [
+            67.0262,
+            24.8191
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-019",
+        "name": "Clifton Road",
+        "highway": "secondary",
+        "start": "Teen Talwar",
+        "end": "Boat Basin"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0336,
+            24.8336
+          ],
+          [
+            67.0183,
+            24.8214
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-019-REV",
+        "name": "Clifton Road",
+        "highway": "secondary",
+        "start": "Boat Basin",
+        "end": "Teen Talwar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0183,
+            24.8214
+          ],
+          [
+            67.0336,
+            24.8336
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-020",
+        "name": "Korangi Road",
+        "highway": "primary",
+        "start": "Clifton",
+        "end": "DHA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0262,
+            24.8191
+          ],
+          [
+            67.0589,
+            24.8355
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-020-REV",
+        "name": "Korangi Road",
+        "highway": "primary",
+        "start": "DHA",
+        "end": "Clifton"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0589,
+            24.8355
+          ],
+          [
+            67.0262,
+            24.8191
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-021",
+        "name": "Korangi Road",
+        "highway": "primary",
+        "start": "DHA",
+        "end": "DHA Phase 5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0589,
+            24.8355
+          ],
+          [
+            67.0445,
+            24.8071
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-021-REV",
+        "name": "Korangi Road",
+        "highway": "primary",
+        "start": "DHA Phase 5",
+        "end": "DHA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0445,
+            24.8071
+          ],
+          [
+            67.0589,
+            24.8355
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-022",
+        "name": "Sea View Road",
+        "highway": "secondary",
+        "start": "DHA Phase 5",
+        "end": "Sea View"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0445,
+            24.8071
+          ],
+          [
+            67.0605,
+            24.7722
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-022-REV",
+        "name": "Sea View Road",
+        "highway": "secondary",
+        "start": "Sea View",
+        "end": "DHA Phase 5"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0605,
+            24.7722
+          ],
+          [
+            67.0445,
+            24.8071
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-023",
+        "name": "Clifton Road",
+        "highway": "primary",
+        "start": "Saddar",
+        "end": "Clifton"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0308,
+            24.8596
+          ],
+          [
+            67.0262,
+            24.8191
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-023-REV",
+        "name": "Clifton Road",
+        "highway": "primary",
+        "start": "Clifton",
+        "end": "Saddar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0262,
+            24.8191
+          ],
+          [
+            67.0308,
+            24.8596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-024",
+        "name": "Garden Road",
+        "highway": "secondary",
+        "start": "Saddar",
+        "end": "Garden"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0308,
+            24.8596
+          ],
+          [
+            67.0309,
+            24.882
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-024-REV",
+        "name": "Garden Road",
+        "highway": "secondary",
+        "start": "Garden",
+        "end": "Saddar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0309,
+            24.882
+          ],
+          [
+            67.0308,
+            24.8596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-025",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Garden",
+        "end": "Nazimabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0309,
+            24.882
+          ],
+          [
+            67.0307,
+            24.9059
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-025-REV",
+        "name": "M.A. Jinnah Road",
+        "highway": "primary",
+        "start": "Nazimabad",
+        "end": "Garden"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0307,
+            24.9059
+          ],
+          [
+            67.0309,
+            24.882
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-026",
+        "name": "Hyderi Road",
+        "highway": "secondary",
+        "start": "Garden",
+        "end": "North Nazimabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0309,
+            24.882
+          ],
+          [
+            67.0477,
+            24.9425
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-026-REV",
+        "name": "Hyderi Road",
+        "highway": "secondary",
+        "start": "North Nazimabad",
+        "end": "Garden"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0477,
+            24.9425
+          ],
+          [
+            67.0309,
+            24.882
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-027",
+        "name": "Shahrah-e-Sher Shah",
+        "highway": "primary",
+        "start": "North Nazimabad",
+        "end": "Federal B Area"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0477,
+            24.9425
+          ],
+          [
+            67.069,
+            24.9256
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-027-REV",
+        "name": "Shahrah-e-Sher Shah",
+        "highway": "primary",
+        "start": "Federal B Area",
+        "end": "North Nazimabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.069,
+            24.9256
+          ],
+          [
+            67.0477,
+            24.9425
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-028",
+        "name": "Lyari Expressway",
+        "highway": "primary",
+        "start": "Federal B Area",
+        "end": "Gulberg"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.069,
+            24.9256
+          ],
+          [
+            67.0706,
+            24.9325
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-028-REV",
+        "name": "Lyari Expressway",
+        "highway": "primary",
+        "start": "Gulberg",
+        "end": "Federal B Area"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0706,
+            24.9325
+          ],
+          [
+            67.069,
+            24.9256
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-029",
+        "name": "Surjani Road",
+        "highway": "primary",
+        "start": "Gulberg",
+        "end": "Surjani Town"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0706,
+            24.9325
+          ],
+          [
+            67.0649,
+            25.0254
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-029-REV",
+        "name": "Surjani Road",
+        "highway": "primary",
+        "start": "Surjani Town",
+        "end": "Gulberg"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0649,
+            25.0254
+          ],
+          [
+            67.0706,
+            24.9325
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-030",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Gulberg",
+        "end": "Gulshan-e-Iqbal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0706,
+            24.9325
+          ],
+          [
+            67.0987,
+            24.9067
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-030-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Gulshan-e-Iqbal",
+        "end": "Gulberg"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0987,
+            24.9067
+          ],
+          [
+            67.0706,
+            24.9325
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-031",
+        "name": "Super Highway",
+        "highway": "trunk",
+        "start": "Gulberg",
+        "end": "Sohrab Goth"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0706,
+            24.9325
+          ],
+          [
+            67.0982,
+            24.9564
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-031-REV",
+        "name": "Super Highway",
+        "highway": "trunk",
+        "start": "Sohrab Goth",
+        "end": "Gulberg"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0982,
+            24.9564
+          ],
+          [
+            67.0706,
+            24.9325
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-032",
+        "name": "Rashid Minhas Road",
+        "highway": "primary",
+        "start": "Sohrab Goth",
+        "end": "Gulistan-e-Johar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0982,
+            24.9564
+          ],
+          [
+            67.1382,
+            24.924
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-032-REV",
+        "name": "Rashid Minhas Road",
+        "highway": "primary",
+        "start": "Gulistan-e-Johar",
+        "end": "Sohrab Goth"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1382,
+            24.924
+          ],
+          [
+            67.0982,
+            24.9564
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-033",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Sohrab Goth",
+        "end": "Gulshan-e-Iqbal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0982,
+            24.9564
+          ],
+          [
+            67.0987,
+            24.9067
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-033-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Gulshan-e-Iqbal",
+        "end": "Sohrab Goth"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0987,
+            24.9067
+          ],
+          [
+            67.0982,
+            24.9564
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-034",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Gulistan-e-Johar",
+        "end": "Safari Park"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1382,
+            24.924
+          ],
+          [
+            67.1114,
+            24.9205
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-034-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Safari Park",
+        "end": "Gulistan-e-Johar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1114,
+            24.9205
+          ],
+          [
+            67.1382,
+            24.924
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-035",
+        "name": "Gulistan-e-Johar Road",
+        "highway": "primary",
+        "start": "Gulistan-e-Johar",
+        "end": "Drigh Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1382,
+            24.924
+          ],
+          [
+            67.1262,
+            24.8863
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-035-REV",
+        "name": "Gulistan-e-Johar Road",
+        "highway": "primary",
+        "start": "Drigh Road",
+        "end": "Gulistan-e-Johar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1262,
+            24.8863
+          ],
+          [
+            67.1382,
+            24.924
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-036",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Gulshan-e-Iqbal",
+        "end": "University Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0987,
+            24.9067
+          ],
+          [
+            67.093,
+            24.9146
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-036-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "University Road",
+        "end": "Gulshan-e-Iqbal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.093,
+            24.9146
+          ],
+          [
+            67.0987,
+            24.9067
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-037",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "University Road",
+        "end": "NIPA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.093,
+            24.9146
+          ],
+          [
+            67.0971,
+            24.9178
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-037-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "NIPA",
+        "end": "University Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0971,
+            24.9178
+          ],
+          [
+            67.093,
+            24.9146
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-038",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "NIPA",
+        "end": "Safari Park"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0971,
+            24.9178
+          ],
+          [
+            67.1114,
+            24.9205
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-038-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Safari Park",
+        "end": "NIPA"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1114,
+            24.9205
+          ],
+          [
+            67.0971,
+            24.9178
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-039",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "University Road",
+        "end": "Gulistan-e-Johar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.093,
+            24.9146
+          ],
+          [
+            67.1382,
+            24.924
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-039-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Gulistan-e-Johar",
+        "end": "University Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.1382,
+            24.924
+          ],
+          [
+            67.093,
+            24.9146
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-040",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "University Road",
+        "end": "Hassan Square"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.093,
+            24.9146
+          ],
+          [
+            67.0739,
+            24.9015
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-040-REV",
+        "name": "University Road",
+        "highway": "primary",
+        "start": "Hassan Square",
+        "end": "University Road"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0739,
+            24.9015
+          ],
+          [
+            67.093,
+            24.9146
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-041",
+        "name": "Sir Shah Suleman Road",
+        "highway": "primary",
+        "start": "Hassan Square",
+        "end": "Shahrah-e-Faisal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0739,
+            24.9015
+          ],
+          [
+            67.0864,
+            24.869
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-041-REV",
+        "name": "Sir Shah Suleman Road",
+        "highway": "primary",
+        "start": "Shahrah-e-Faisal",
+        "end": "Hassan Square"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0864,
+            24.869
+          ],
+          [
+            67.0739,
+            24.9015
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-042",
+        "name": "Shaheed-e-Millat Road",
+        "highway": "primary",
+        "start": "Hassan Square",
+        "end": "FTC"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0739,
+            24.9015
+          ],
+          [
+            67.0496,
+            24.8591
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-042-REV",
+        "name": "Shaheed-e-Millat Road",
+        "highway": "primary",
+        "start": "FTC",
+        "end": "Hassan Square"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0496,
+            24.8591
+          ],
+          [
+            67.0739,
+            24.9015
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-043",
+        "name": "Shaheed-e-Millat Road",
+        "highway": "primary",
+        "start": "Hassan Square",
+        "end": "PECHS"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0739,
+            24.9015
+          ],
+          [
+            67.0587,
+            24.8685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-043-REV",
+        "name": "Shaheed-e-Millat Road",
+        "highway": "primary",
+        "start": "PECHS",
+        "end": "Hassan Square"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0587,
+            24.8685
+          ],
+          [
+            67.0739,
+            24.9015
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-044",
+        "name": "Shaheed-e-Millat Road",
+        "highway": "primary",
+        "start": "PECHS",
+        "end": "Nursery"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0587,
+            24.8685
+          ],
+          [
+            67.0618,
+            24.8609
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-044-REV",
+        "name": "Shaheed-e-Millat Road",
+        "highway": "primary",
+        "start": "Nursery",
+        "end": "PECHS"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0618,
+            24.8609
+          ],
+          [
+            67.0587,
+            24.8685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-045",
+        "name": "Bahadurabad Road",
+        "highway": "secondary",
+        "start": "Nursery",
+        "end": "Bahadurabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0618,
+            24.8609
+          ],
+          [
+            67.0703,
+            24.8782
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-045-REV",
+        "name": "Bahadurabad Road",
+        "highway": "secondary",
+        "start": "Bahadurabad",
+        "end": "Nursery"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0703,
+            24.8782
+          ],
+          [
+            67.0618,
+            24.8609
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-046",
+        "name": "Shahrah-e-Faisal",
+        "highway": "primary",
+        "start": "Bahadurabad",
+        "end": "Shahrah-e-Faisal"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0703,
+            24.8782
+          ],
+          [
+            67.0864,
+            24.869
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-046-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "primary",
+        "start": "Shahrah-e-Faisal",
+        "end": "Bahadurabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0864,
+            24.869
+          ],
+          [
+            67.0703,
+            24.8782
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-047",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "PECHS",
+        "end": "Karsaz"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0587,
+            24.8685
+          ],
+          [
+            67.099,
+            24.8778
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-047-REV",
+        "name": "Shahrah-e-Faisal",
+        "highway": "trunk",
+        "start": "Karsaz",
+        "end": "PECHS"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.099,
+            24.8778
+          ],
+          [
+            67.0587,
+            24.8685
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-048",
+        "name": "Sir Shah Suleman Road",
+        "highway": "primary",
+        "start": "Numaish",
+        "end": "Liaquatabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0364,
+            24.8731
+          ],
+          [
+            67.0386,
+            24.903
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-048-REV",
+        "name": "Sir Shah Suleman Road",
+        "highway": "primary",
+        "start": "Liaquatabad",
+        "end": "Numaish"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0386,
+            24.903
+          ],
+          [
+            67.0364,
+            24.8731
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-049",
+        "name": "Liaquatabad Road",
+        "highway": "secondary",
+        "start": "Liaquatabad",
+        "end": "Nazimabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0386,
+            24.903
+          ],
+          [
+            67.0307,
+            24.9059
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-049-REV",
+        "name": "Liaquatabad Road",
+        "highway": "secondary",
+        "start": "Nazimabad",
+        "end": "Liaquatabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0307,
+            24.9059
+          ],
+          [
+            67.0386,
+            24.903
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-050",
+        "name": "Manghopir Road",
+        "highway": "primary",
+        "start": "Nazimabad",
+        "end": "SITE Area"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0307,
+            24.9059
+          ],
+          [
+            67.0065,
+            24.9132
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-050-REV",
+        "name": "Manghopir Road",
+        "highway": "primary",
+        "start": "SITE Area",
+        "end": "Nazimabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0065,
+            24.9132
+          ],
+          [
+            67.0307,
+            24.9059
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-051",
+        "name": "I.I. Chundrigar Road",
+        "highway": "primary",
+        "start": "SITE Area",
+        "end": "Saddar"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0065,
+            24.9132
+          ],
+          [
+            67.0308,
+            24.8596
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-051-REV",
+        "name": "I.I. Chundrigar Road",
+        "highway": "primary",
+        "start": "Saddar",
+        "end": "SITE Area"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0308,
+            24.8596
+          ],
+          [
+            67.0065,
+            24.9132
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-052",
+        "name": "Lyari Expressway",
+        "highway": "primary",
+        "start": "SITE Area",
+        "end": "Lyari"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0065,
+            24.9132
+          ],
+          [
+            66.9983,
+            24.8644
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-052-REV",
+        "name": "Lyari Expressway",
+        "highway": "primary",
+        "start": "Lyari",
+        "end": "SITE Area"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9983,
+            24.8644
+          ],
+          [
+            67.0065,
+            24.9132
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-053",
+        "name": "Maripur Road",
+        "highway": "primary",
+        "start": "Lyari",
+        "end": "Merewether Tower"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9983,
+            24.8644
+          ],
+          [
+            66.9974,
+            24.8489
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-053-REV",
+        "name": "Maripur Road",
+        "highway": "primary",
+        "start": "Merewether Tower",
+        "end": "Lyari"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            66.9974,
+            24.8489
+          ],
+          [
+            66.9983,
+            24.8644
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-054",
+        "name": "Bahadurabad Road",
+        "highway": "secondary",
+        "start": "Bahadurabad",
+        "end": "FTC"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0703,
+            24.8782
+          ],
+          [
+            67.0496,
+            24.8591
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "road_id": "KARACHI-R-054-REV",
+        "name": "Bahadurabad Road",
+        "highway": "secondary",
+        "start": "FTC",
+        "end": "Bahadurabad"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            67.0496,
+            24.8591
+          ],
+          [
+            67.0703,
+            24.8782
+          ]
+        ]
+      }
+    }
+  ]
+}

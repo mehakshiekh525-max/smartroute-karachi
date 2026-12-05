@@ -1,0 +1,528 @@
+{
+  "source": "OpenStreetMap Nominatim and drivable-road node snapping",
+  "snap_warning_m": 500.0,
+  "snap_failure_m": 2000.0,
+  "landmarks": {
+    "saddar": {
+      "name": "Saddar",
+      "original_coordinates": [
+        67.0308157,
+        24.859649
+      ],
+      "osm_type": "way",
+      "osm_id": "719060401",
+      "snapped_node_id": "osm:6865200947",
+      "snap_distance_m": 1.8,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "merewether-tower": {
+      "name": "Merewether Tower",
+      "original_coordinates": [
+        66.9973739,
+        24.848906
+      ],
+      "osm_type": "node",
+      "osm_id": "7365527840",
+      "snapped_node_id": "osm:7365527839",
+      "snap_distance_m": 4.1,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "numaish": {
+      "name": "Numaish",
+      "original_coordinates": [
+        67.0364261,
+        24.8730633
+      ],
+      "osm_type": "node",
+      "osm_id": "4793639795",
+      "snapped_node_id": "osm:4734411636",
+      "snap_distance_m": 10.9,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "burns-road": {
+      "name": "Burns Road",
+      "original_coordinates": [
+        67.015028,
+        24.8580783
+      ],
+      "osm_type": "way",
+      "osm_id": "204400380",
+      "snapped_node_id": "osm:6474129752",
+      "snap_distance_m": 7.8,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "garden": {
+      "name": "Garden",
+      "original_coordinates": [
+        67.0309179,
+        24.8819943
+      ],
+      "osm_type": "way",
+      "osm_id": "719068961",
+      "snapped_node_id": "osm:10613403560",
+      "snap_distance_m": 8.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "clifton": {
+      "name": "Clifton",
+      "original_coordinates": [
+        67.0262397,
+        24.8190552
+      ],
+      "osm_type": "way",
+      "osm_id": "487063875",
+      "snapped_node_id": "osm:5092136915",
+      "snap_distance_m": 6.6,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "teen-talwar": {
+      "name": "Teen Talwar",
+      "original_coordinates": [
+        67.0335694,
+        24.8335775
+      ],
+      "osm_type": "node",
+      "osm_id": "4963136514",
+      "snapped_node_id": "osm:5050711556",
+      "snap_distance_m": 16.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "boat-basin": {
+      "name": "Boat Basin",
+      "original_coordinates": [
+        67.0183042,
+        24.821449
+      ],
+      "osm_type": "way",
+      "osm_id": "712243900",
+      "snapped_node_id": "osm:5483088124",
+      "snap_distance_m": 202.1,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "dha-phase-1": {
+      "name": "DHA Phase 1",
+      "original_coordinates": [
+        67.0631958,
+        24.8418337
+      ],
+      "osm_type": "node",
+      "osm_id": "5327511637",
+      "snapped_node_id": "osm:5327511637",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "dha-phase-2": {
+      "name": "DHA Phase 2",
+      "original_coordinates": [
+        67.0588719,
+        24.8355053
+      ],
+      "osm_type": "way",
+      "osm_id": "484582379",
+      "snapped_node_id": "osm:5271783408",
+      "snap_distance_m": 5.2,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "dha-phase-5": {
+      "name": "DHA Phase 5",
+      "original_coordinates": [
+        67.0444644,
+        24.8071358
+      ],
+      "osm_type": "node",
+      "osm_id": "5327511640",
+      "snapped_node_id": "osm:7511330531",
+      "snap_distance_m": 18.4,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "dha-phase-6": {
+      "name": "DHA Phase 6",
+      "original_coordinates": [
+        67.0754118,
+        24.8022428
+      ],
+      "osm_type": "way",
+      "osm_id": "221697409",
+      "snapped_node_id": "osm:5239590564",
+      "snap_distance_m": 9.8,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "sea-view": {
+      "name": "Sea View",
+      "original_coordinates": [
+        67.0604501,
+        24.7722082
+      ],
+      "osm_type": "way",
+      "osm_id": "546732916",
+      "snapped_node_id": "osm:5130884685",
+      "snap_distance_m": 46.4,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "pechs": {
+      "name": "PECHS",
+      "original_coordinates": [
+        67.0587242,
+        24.8684802
+      ],
+      "osm_type": "way",
+      "osm_id": "520256104",
+      "snapped_node_id": "osm:5039196326",
+      "snap_distance_m": 6.7,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "nursery": {
+      "name": "Nursery",
+      "original_coordinates": [
+        67.0617594,
+        24.8608611
+      ],
+      "osm_type": "way",
+      "osm_id": "783838170",
+      "snapped_node_id": "osm:5022374917",
+      "snap_distance_m": 8.6,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "shahrah-e-faisal": {
+      "name": "Shahrah-e-Faisal",
+      "original_coordinates": [
+        67.0864405,
+        24.8689864
+      ],
+      "osm_type": "way",
+      "osm_id": "519345883",
+      "snapped_node_id": "osm:5064287258",
+      "snap_distance_m": 49.8,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "ftc": {
+      "name": "FTC",
+      "original_coordinates": [
+        67.0495613,
+        24.8590985
+      ],
+      "osm_type": "way",
+      "osm_id": "176181505",
+      "snapped_node_id": "osm:4760532743",
+      "snap_distance_m": 21.3,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "karsaz": {
+      "name": "Karsaz",
+      "original_coordinates": [
+        67.0989711,
+        24.8778199
+      ],
+      "osm_type": "node",
+      "osm_id": "6774116520",
+      "snapped_node_id": "osm:11740124734",
+      "snap_distance_m": 9.2,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "drigh-road": {
+      "name": "Drigh Road",
+      "original_coordinates": [
+        67.1261891,
+        24.8863153
+      ],
+      "osm_type": "node",
+      "osm_id": "3523382867",
+      "snapped_node_id": "osm:13368860582",
+      "snap_distance_m": 6.3,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "malir-halt": {
+      "name": "Malir Halt",
+      "original_coordinates": [
+        67.1745528,
+        24.8844268
+      ],
+      "osm_type": "node",
+      "osm_id": "5226556649",
+      "snapped_node_id": "osm:13368860570",
+      "snap_distance_m": 8.5,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "jinnah-international-airport": {
+      "name": "Jinnah International Airport",
+      "original_coordinates": [
+        67.1614489,
+        24.9058248
+      ],
+      "osm_type": "way",
+      "osm_id": "435769885",
+      "snapped_node_id": "osm:5688464429",
+      "snap_distance_m": 280.6,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "gulshan-e-iqbal": {
+      "name": "Gulshan-e-Iqbal",
+      "original_coordinates": [
+        67.0986573,
+        24.9067294
+      ],
+      "osm_type": "relation",
+      "osm_id": "16350240",
+      "snapped_node_id": "osm:5265904194",
+      "snap_distance_m": 81.5,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "nipa": {
+      "name": "NIPA",
+      "original_coordinates": [
+        67.0971368,
+        24.917822
+      ],
+      "osm_type": "node",
+      "osm_id": "253626696",
+      "snapped_node_id": "osm:5060379502",
+      "snap_distance_m": 27.5,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "hassan-square": {
+      "name": "Hassan Square",
+      "original_coordinates": [
+        67.0739031,
+        24.9014648
+      ],
+      "osm_type": "node",
+      "osm_id": "1867147018",
+      "snapped_node_id": "osm:4944328378",
+      "snap_distance_m": 27.6,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "university-road": {
+      "name": "University Road",
+      "original_coordinates": [
+        67.0929703,
+        24.9146321
+      ],
+      "osm_type": "way",
+      "osm_id": "26153461",
+      "snapped_node_id": "osm:9185767506",
+      "snap_distance_m": 33.6,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "gulistan-e-jauhar": {
+      "name": "Gulistan-e-Jauhar",
+      "original_coordinates": [
+        67.1382134,
+        24.9240162
+      ],
+      "osm_type": "node",
+      "osm_id": "6774100542",
+      "snapped_node_id": "osm:2325609502",
+      "snap_distance_m": 25.1,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "safari-park": {
+      "name": "Safari Park",
+      "original_coordinates": [
+        67.1114464,
+        24.9205008
+      ],
+      "osm_type": "way",
+      "osm_id": "26635428",
+      "snapped_node_id": "osm:6059953805",
+      "snap_distance_m": 102.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "korangi": {
+      "name": "Korangi",
+      "original_coordinates": [
+        67.1403735,
+        24.8206928
+      ],
+      "osm_type": "relation",
+      "osm_id": "16350630",
+      "snapped_node_id": "osm:2321862552",
+      "snap_distance_m": 51.2,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "landhi": {
+      "name": "Landhi",
+      "original_coordinates": [
+        67.1774095,
+        24.8351918
+      ],
+      "osm_type": "relation",
+      "osm_id": "16350631",
+      "snapped_node_id": "osm:2056769536",
+      "snap_distance_m": 24.9,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "north-nazimabad": {
+      "name": "North Nazimabad",
+      "original_coordinates": [
+        67.0477185,
+        24.9424616
+      ],
+      "osm_type": "relation",
+      "osm_id": "16349278",
+      "snapped_node_id": "osm:285092667",
+      "snap_distance_m": 7.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "nazimabad": {
+      "name": "Nazimabad",
+      "original_coordinates": [
+        67.0307183,
+        24.905865
+      ],
+      "osm_type": "way",
+      "osm_id": "520289297",
+      "snapped_node_id": "osm:5158811951",
+      "snap_distance_m": 18.8,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "liaquatabad": {
+      "name": "Liaquatabad",
+      "original_coordinates": [
+        67.0386279,
+        24.9029771
+      ],
+      "osm_type": "relation",
+      "osm_id": "16349279",
+      "snapped_node_id": "osm:2296425719",
+      "snap_distance_m": 59.8,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "federal-b-area": {
+      "name": "Federal B Area",
+      "original_coordinates": [
+        67.0689573,
+        24.9256493
+      ],
+      "osm_type": "node",
+      "osm_id": "5147084740",
+      "snapped_node_id": "osm:5081927612",
+      "snap_distance_m": 3.1,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "gulberg": {
+      "name": "Gulberg",
+      "original_coordinates": [
+        67.0705588,
+        24.9325432
+      ],
+      "osm_type": "relation",
+      "osm_id": "16349280",
+      "snapped_node_id": "osm:6426006474",
+      "snap_distance_m": 15.6,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "buffer-zone": {
+      "name": "Buffer Zone",
+      "original_coordinates": [
+        67.0670153,
+        24.9552547
+      ],
+      "osm_type": "way",
+      "osm_id": "553100137",
+      "snapped_node_id": "osm:2462825996",
+      "snap_distance_m": 11.7,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "surjani-town": {
+      "name": "Surjani Town",
+      "original_coordinates": [
+        67.0649138,
+        25.0253824
+      ],
+      "osm_type": "node",
+      "osm_id": "4785718494",
+      "snapped_node_id": "osm:2857702707",
+      "snap_distance_m": 12.3,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "new-karachi": {
+      "name": "New Karachi",
+      "original_coordinates": [
+        67.0669523,
+        24.9725357
+      ],
+      "osm_type": "relation",
+      "osm_id": "16349277",
+      "snapped_node_id": "osm:5084116561",
+      "snap_distance_m": 22.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "site-area": {
+      "name": "SITE Area",
+      "original_coordinates": [
+        67.0064849,
+        24.9131997
+      ],
+      "osm_type": "relation",
+      "osm_id": "16347664",
+      "snapped_node_id": "osm:6989317472",
+      "snap_distance_m": 24.7,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "lyari": {
+      "name": "Lyari",
+      "original_coordinates": [
+        66.9982713,
+        24.864427
+      ],
+      "osm_type": "relation",
+      "osm_id": "16350833",
+      "snapped_node_id": "osm:7810570479",
+      "snap_distance_m": 13.4,
+      "snap_reliable": true,
+      "connected": true
+    },
+    "keamari": {
+      "name": "Keamari",
+      "original_coordinates": [
+        66.9840531,
+        24.821889
+      ],
+      "osm_type": "relation",
+      "osm_id": "16351020",
+      "snapped_node_id": "osm:7800475588",
+      "snap_distance_m": 25.7,
+      "snap_reliable": true,
+      "connected": true
+    }
+  },
+  "failed_snaps": []
+}

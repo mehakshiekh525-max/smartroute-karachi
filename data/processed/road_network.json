@@ -1,0 +1,3731 @@
+{
+  "metadata": {
+    "source": "OpenStreetMap",
+    "road_data_source": "Simplified Karachi hybrid road topology derived from OSM corridor locations",
+    "road_data_url": "https://download.geofabrik.de/asia/pakistan-latest.osm.pbf",
+    "license": "Open Database License (ODbL)",
+    "map_type": "custom-simplified",
+    "custom_node_count": 40,
+    "custom_directed_edge_count": 108,
+    "custom_road_segment_count": 108,
+    "connected_components": 1,
+    "snapped_landmark_count": 40,
+    "failed_snap_count": 0,
+    "unreliable_snap_count": 0,
+    "travel_time_estimate": "Great-circle edge length divided by a realistic road-class speed.",
+    "estimated_cost_formula": "round(distance_km * 45 + travel_minutes * 3).",
+    "traffic_data": false
+  },
+  "locations": [
+    {
+      "id": "karachi-airport",
+      "name": "Karachi Airport",
+      "area": "Airport",
+      "latitude": 24.9068,
+      "longitude": 67.1607,
+      "snapped_node_id": "karachi:01",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "malir-halt",
+      "name": "Malir Halt",
+      "area": "Malir",
+      "latitude": 24.8844,
+      "longitude": 67.1746,
+      "snapped_node_id": "karachi:02",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "malir",
+      "name": "Malir",
+      "area": "Malir",
+      "latitude": 24.8716,
+      "longitude": 67.1985,
+      "snapped_node_id": "karachi:03",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "landhi",
+      "name": "Landhi",
+      "area": "Landhi",
+      "latitude": 24.8352,
+      "longitude": 67.1774,
+      "snapped_node_id": "karachi:04",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "korangi",
+      "name": "Korangi",
+      "area": "Korangi",
+      "latitude": 24.8207,
+      "longitude": 67.1404,
+      "snapped_node_id": "karachi:05",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "port-qasim",
+      "name": "Port Qasim",
+      "area": "Industrial",
+      "latitude": 24.79,
+      "longitude": 67.21,
+      "snapped_node_id": "karachi:06",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "dha",
+      "name": "DHA",
+      "area": "DHA",
+      "latitude": 24.8355,
+      "longitude": 67.0589,
+      "snapped_node_id": "karachi:07",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "dha-phase-5",
+      "name": "DHA Phase 5",
+      "area": "DHA",
+      "latitude": 24.8071,
+      "longitude": 67.0445,
+      "snapped_node_id": "karachi:08",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "sea-view",
+      "name": "Sea View",
+      "area": "DHA",
+      "latitude": 24.7722,
+      "longitude": 67.0605,
+      "snapped_node_id": "karachi:09",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "clifton",
+      "name": "Clifton",
+      "area": "Clifton",
+      "latitude": 24.8191,
+      "longitude": 67.0262,
+      "snapped_node_id": "karachi:10",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "boat-basin",
+      "name": "Boat Basin",
+      "area": "Clifton",
+      "latitude": 24.8214,
+      "longitude": 67.0183,
+      "snapped_node_id": "karachi:11",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "teen-talwar",
+      "name": "Teen Talwar",
+      "area": "Clifton",
+      "latitude": 24.8336,
+      "longitude": 67.0336,
+      "snapped_node_id": "karachi:12",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "saddar",
+      "name": "Saddar",
+      "area": "Central",
+      "latitude": 24.8596,
+      "longitude": 67.0308,
+      "snapped_node_id": "karachi:13",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "merewether-tower",
+      "name": "Merewether Tower",
+      "area": "Central",
+      "latitude": 24.8489,
+      "longitude": 66.9974,
+      "snapped_node_id": "karachi:14",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "burns-road",
+      "name": "Burns Road",
+      "area": "Central",
+      "latitude": 24.8581,
+      "longitude": 67.015,
+      "snapped_node_id": "karachi:15",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "numaish",
+      "name": "Numaish",
+      "area": "Central",
+      "latitude": 24.8731,
+      "longitude": 67.0364,
+      "snapped_node_id": "karachi:16",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "ma-jinnah-road",
+      "name": "M.A. Jinnah Road",
+      "area": "Central",
+      "latitude": 24.8632,
+      "longitude": 67.0209,
+      "snapped_node_id": "karachi:17",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "garden",
+      "name": "Garden",
+      "area": "Central",
+      "latitude": 24.882,
+      "longitude": 67.0309,
+      "snapped_node_id": "karachi:18",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "pechs",
+      "name": "PECHS",
+      "area": "PECHS",
+      "latitude": 24.8685,
+      "longitude": 67.0587,
+      "snapped_node_id": "karachi:19",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "bahadurabad",
+      "name": "Bahadurabad",
+      "area": "PECHS",
+      "latitude": 24.8782,
+      "longitude": 67.0703,
+      "snapped_node_id": "karachi:20",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "shahrah-e-faisal",
+      "name": "Shahrah-e-Faisal",
+      "area": "East",
+      "latitude": 24.869,
+      "longitude": 67.0864,
+      "snapped_node_id": "karachi:21",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "ftc",
+      "name": "FTC",
+      "area": "Central",
+      "latitude": 24.8591,
+      "longitude": 67.0496,
+      "snapped_node_id": "karachi:22",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "nursery",
+      "name": "Nursery",
+      "area": "PECHS",
+      "latitude": 24.8609,
+      "longitude": 67.0618,
+      "snapped_node_id": "karachi:23",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "karsaz",
+      "name": "Karsaz",
+      "area": "East",
+      "latitude": 24.8778,
+      "longitude": 67.099,
+      "snapped_node_id": "karachi:24",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "drigh-road",
+      "name": "Drigh Road",
+      "area": "East",
+      "latitude": 24.8863,
+      "longitude": 67.1262,
+      "snapped_node_id": "karachi:25",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "gulshan-e-iqbal",
+      "name": "Gulshan-e-Iqbal",
+      "area": "East",
+      "latitude": 24.9067,
+      "longitude": 67.0987,
+      "snapped_node_id": "karachi:26",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "gulistan-e-johar",
+      "name": "Gulistan-e-Johar",
+      "area": "East",
+      "latitude": 24.924,
+      "longitude": 67.1382,
+      "snapped_node_id": "karachi:27",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "safari-park",
+      "name": "Safari Park",
+      "area": "East",
+      "latitude": 24.9205,
+      "longitude": 67.1114,
+      "snapped_node_id": "karachi:28",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "university-road",
+      "name": "University Road",
+      "area": "East",
+      "latitude": 24.9146,
+      "longitude": 67.093,
+      "snapped_node_id": "karachi:29",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "nipa",
+      "name": "NIPA",
+      "area": "East",
+      "latitude": 24.9178,
+      "longitude": 67.0971,
+      "snapped_node_id": "karachi:30",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "hassan-square",
+      "name": "Hassan Square",
+      "area": "East",
+      "latitude": 24.9015,
+      "longitude": 67.0739,
+      "snapped_node_id": "karachi:31",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "north-nazimabad",
+      "name": "North Nazimabad",
+      "area": "North",
+      "latitude": 24.9425,
+      "longitude": 67.0477,
+      "snapped_node_id": "karachi:32",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "nazimabad",
+      "name": "Nazimabad",
+      "area": "North",
+      "latitude": 24.9059,
+      "longitude": 67.0307,
+      "snapped_node_id": "karachi:33",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "liaquatabad",
+      "name": "Liaquatabad",
+      "area": "North",
+      "latitude": 24.903,
+      "longitude": 67.0386,
+      "snapped_node_id": "karachi:34",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "federal-b-area",
+      "name": "Federal B Area",
+      "area": "North",
+      "latitude": 24.9256,
+      "longitude": 67.069,
+      "snapped_node_id": "karachi:35",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "gulberg",
+      "name": "Gulberg",
+      "area": "North",
+      "latitude": 24.9325,
+      "longitude": 67.0706,
+      "snapped_node_id": "karachi:36",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "sohrab-goth",
+      "name": "Sohrab Goth",
+      "area": "North",
+      "latitude": 24.9564,
+      "longitude": 67.0982,
+      "snapped_node_id": "karachi:37",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "surjani-town",
+      "name": "Surjani Town",
+      "area": "North",
+      "latitude": 25.0254,
+      "longitude": 67.0649,
+      "snapped_node_id": "karachi:38",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "site-area",
+      "name": "SITE Area",
+      "area": "West",
+      "latitude": 24.9132,
+      "longitude": 67.0065,
+      "snapped_node_id": "karachi:39",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    },
+    {
+      "id": "lyari",
+      "name": "Lyari",
+      "area": "West",
+      "latitude": 24.8644,
+      "longitude": 66.9983,
+      "snapped_node_id": "karachi:40",
+      "snap_distance_m": 0.0,
+      "snap_reliable": true,
+      "connected": true
+    }
+  ],
+  "road_nodes": [
+    {
+      "node_id": "karachi:01",
+      "latitude": 24.9068,
+      "longitude": 67.1607,
+      "label": "Karachi Airport"
+    },
+    {
+      "node_id": "karachi:02",
+      "latitude": 24.8844,
+      "longitude": 67.1746,
+      "label": "Malir Halt"
+    },
+    {
+      "node_id": "karachi:03",
+      "latitude": 24.8716,
+      "longitude": 67.1985,
+      "label": "Malir"
+    },
+    {
+      "node_id": "karachi:04",
+      "latitude": 24.8352,
+      "longitude": 67.1774,
+      "label": "Landhi"
+    },
+    {
+      "node_id": "karachi:05",
+      "latitude": 24.8207,
+      "longitude": 67.1404,
+      "label": "Korangi"
+    },
+    {
+      "node_id": "karachi:06",
+      "latitude": 24.79,
+      "longitude": 67.21,
+      "label": "Port Qasim"
+    },
+    {
+      "node_id": "karachi:07",
+      "latitude": 24.8355,
+      "longitude": 67.0589,
+      "label": "DHA"
+    },
+    {
+      "node_id": "karachi:08",
+      "latitude": 24.8071,
+      "longitude": 67.0445,
+      "label": "DHA Phase 5"
+    },
+    {
+      "node_id": "karachi:09",
+      "latitude": 24.7722,
+      "longitude": 67.0605,
+      "label": "Sea View"
+    },
+    {
+      "node_id": "karachi:10",
+      "latitude": 24.8191,
+      "longitude": 67.0262,
+      "label": "Clifton"
+    },
+    {
+      "node_id": "karachi:11",
+      "latitude": 24.8214,
+      "longitude": 67.0183,
+      "label": "Boat Basin"
+    },
+    {
+      "node_id": "karachi:12",
+      "latitude": 24.8336,
+      "longitude": 67.0336,
+      "label": "Teen Talwar"
+    },
+    {
+      "node_id": "karachi:13",
+      "latitude": 24.8596,
+      "longitude": 67.0308,
+      "label": "Saddar"
+    },
+    {
+      "node_id": "karachi:14",
+      "latitude": 24.8489,
+      "longitude": 66.9974,
+      "label": "Merewether Tower"
+    },
+    {
+      "node_id": "karachi:15",
+      "latitude": 24.8581,
+      "longitude": 67.015,
+      "label": "Burns Road"
+    },
+    {
+      "node_id": "karachi:16",
+      "latitude": 24.8731,
+      "longitude": 67.0364,
+      "label": "Numaish"
+    },
+    {
+      "node_id": "karachi:17",
+      "latitude": 24.8632,
+      "longitude": 67.0209,
+      "label": "M.A. Jinnah Road"
+    },
+    {
+      "node_id": "karachi:18",
+      "latitude": 24.882,
+      "longitude": 67.0309,
+      "label": "Garden"
+    },
+    {
+      "node_id": "karachi:19",
+      "latitude": 24.8685,
+      "longitude": 67.0587,
+      "label": "PECHS"
+    },
+    {
+      "node_id": "karachi:20",
+      "latitude": 24.8782,
+      "longitude": 67.0703,
+      "label": "Bahadurabad"
+    },
+    {
+      "node_id": "karachi:21",
+      "latitude": 24.869,
+      "longitude": 67.0864,
+      "label": "Shahrah-e-Faisal"
+    },
+    {
+      "node_id": "karachi:22",
+      "latitude": 24.8591,
+      "longitude": 67.0496,
+      "label": "FTC"
+    },
+    {
+      "node_id": "karachi:23",
+      "latitude": 24.8609,
+      "longitude": 67.0618,
+      "label": "Nursery"
+    },
+    {
+      "node_id": "karachi:24",
+      "latitude": 24.8778,
+      "longitude": 67.099,
+      "label": "Karsaz"
+    },
+    {
+      "node_id": "karachi:25",
+      "latitude": 24.8863,
+      "longitude": 67.1262,
+      "label": "Drigh Road"
+    },
+    {
+      "node_id": "karachi:26",
+      "latitude": 24.9067,
+      "longitude": 67.0987,
+      "label": "Gulshan-e-Iqbal"
+    },
+    {
+      "node_id": "karachi:27",
+      "latitude": 24.924,
+      "longitude": 67.1382,
+      "label": "Gulistan-e-Johar"
+    },
+    {
+      "node_id": "karachi:28",
+      "latitude": 24.9205,
+      "longitude": 67.1114,
+      "label": "Safari Park"
+    },
+    {
+      "node_id": "karachi:29",
+      "latitude": 24.9146,
+      "longitude": 67.093,
+      "label": "University Road"
+    },
+    {
+      "node_id": "karachi:30",
+      "latitude": 24.9178,
+      "longitude": 67.0971,
+      "label": "NIPA"
+    },
+    {
+      "node_id": "karachi:31",
+      "latitude": 24.9015,
+      "longitude": 67.0739,
+      "label": "Hassan Square"
+    },
+    {
+      "node_id": "karachi:32",
+      "latitude": 24.9425,
+      "longitude": 67.0477,
+      "label": "North Nazimabad"
+    },
+    {
+      "node_id": "karachi:33",
+      "latitude": 24.9059,
+      "longitude": 67.0307,
+      "label": "Nazimabad"
+    },
+    {
+      "node_id": "karachi:34",
+      "latitude": 24.903,
+      "longitude": 67.0386,
+      "label": "Liaquatabad"
+    },
+    {
+      "node_id": "karachi:35",
+      "latitude": 24.9256,
+      "longitude": 67.069,
+      "label": "Federal B Area"
+    },
+    {
+      "node_id": "karachi:36",
+      "latitude": 24.9325,
+      "longitude": 67.0706,
+      "label": "Gulberg"
+    },
+    {
+      "node_id": "karachi:37",
+      "latitude": 24.9564,
+      "longitude": 67.0982,
+      "label": "Sohrab Goth"
+    },
+    {
+      "node_id": "karachi:38",
+      "latitude": 25.0254,
+      "longitude": 67.0649,
+      "label": "Surjani Town"
+    },
+    {
+      "node_id": "karachi:39",
+      "latitude": 24.9132,
+      "longitude": 67.0065,
+      "label": "SITE Area"
+    },
+    {
+      "node_id": "karachi:40",
+      "latitude": 24.8644,
+      "longitude": 66.9983,
+      "label": "Lyari"
+    }
+  ],
+  "roads": [
+    {
+      "road_id": "KARACHI-R-001",
+      "name": "Jinnah Avenue",
+      "highway": "trunk",
+      "start_node_id": "karachi:01",
+      "end_node_id": "karachi:02",
+      "start": "Karachi Airport",
+      "end": "Malir Halt",
+      "length_m": 2858.23,
+      "distance_km": 2.858,
+      "travel_minutes": 2.638,
+      "estimated_cost_pkr": 137,
+      "geometry": [
+        [
+          67.1607,
+          24.9068
+        ],
+        [
+          67.1746,
+          24.8844
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-001-REV",
+      "name": "Jinnah Avenue",
+      "highway": "trunk",
+      "start_node_id": "karachi:02",
+      "end_node_id": "karachi:01",
+      "start": "Malir Halt",
+      "end": "Karachi Airport",
+      "length_m": 2858.23,
+      "distance_km": 2.858,
+      "travel_minutes": 2.638,
+      "estimated_cost_pkr": 137,
+      "geometry": [
+        [
+          67.1746,
+          24.8844
+        ],
+        [
+          67.1607,
+          24.9068
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-002",
+      "name": "Malir Road",
+      "highway": "primary",
+      "start_node_id": "karachi:02",
+      "end_node_id": "karachi:03",
+      "start": "Malir Halt",
+      "end": "Malir",
+      "length_m": 2799.72,
+      "distance_km": 2.8,
+      "travel_minutes": 3.054,
+      "estimated_cost_pkr": 135,
+      "geometry": [
+        [
+          67.1746,
+          24.8844
+        ],
+        [
+          67.1985,
+          24.8716
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-002-REV",
+      "name": "Malir Road",
+      "highway": "primary",
+      "start_node_id": "karachi:03",
+      "end_node_id": "karachi:02",
+      "start": "Malir",
+      "end": "Malir Halt",
+      "length_m": 2799.72,
+      "distance_km": 2.8,
+      "travel_minutes": 3.054,
+      "estimated_cost_pkr": 135,
+      "geometry": [
+        [
+          67.1985,
+          24.8716
+        ],
+        [
+          67.1746,
+          24.8844
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-003",
+      "name": "Quaidabad Road",
+      "highway": "primary",
+      "start_node_id": "karachi:03",
+      "end_node_id": "karachi:04",
+      "start": "Malir",
+      "end": "Landhi",
+      "length_m": 4573.24,
+      "distance_km": 4.573,
+      "travel_minutes": 4.989,
+      "estimated_cost_pkr": 221,
+      "geometry": [
+        [
+          67.1985,
+          24.8716
+        ],
+        [
+          67.1774,
+          24.8352
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-003-REV",
+      "name": "Quaidabad Road",
+      "highway": "primary",
+      "start_node_id": "karachi:04",
+      "end_node_id": "karachi:03",
+      "start": "Landhi",
+      "end": "Malir",
+      "length_m": 4573.24,
+      "distance_km": 4.573,
+      "travel_minutes": 4.989,
+      "estimated_cost_pkr": 221,
+      "geometry": [
+        [
+          67.1774,
+          24.8352
+        ],
+        [
+          67.1985,
+          24.8716
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-004",
+      "name": "Korangi Road",
+      "highway": "primary",
+      "start_node_id": "karachi:04",
+      "end_node_id": "karachi:05",
+      "start": "Landhi",
+      "end": "Korangi",
+      "length_m": 4067.18,
+      "distance_km": 4.067,
+      "travel_minutes": 4.437,
+      "estimated_cost_pkr": 196,
+      "geometry": [
+        [
+          67.1774,
+          24.8352
+        ],
+        [
+          67.1404,
+          24.8207
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-004-REV",
+      "name": "Korangi Road",
+      "highway": "primary",
+      "start_node_id": "karachi:05",
+      "end_node_id": "karachi:04",
+      "start": "Korangi",
+      "end": "Landhi",
+      "length_m": 4067.18,
+      "distance_km": 4.067,
+      "travel_minutes": 4.437,
+      "estimated_cost_pkr": 196,
+      "geometry": [
+        [
+          67.1404,
+          24.8207
+        ],
+        [
+          67.1774,
+          24.8352
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-005",
+      "name": "Port Qasim Road",
+      "highway": "trunk",
+      "start_node_id": "karachi:05",
+      "end_node_id": "karachi:06",
+      "start": "Korangi",
+      "end": "Port Qasim",
+      "length_m": 7810.62,
+      "distance_km": 7.811,
+      "travel_minutes": 7.21,
+      "estimated_cost_pkr": 373,
+      "geometry": [
+        [
+          67.1404,
+          24.8207
+        ],
+        [
+          67.21,
+          24.79
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-005-REV",
+      "name": "Port Qasim Road",
+      "highway": "trunk",
+      "start_node_id": "karachi:06",
+      "end_node_id": "karachi:05",
+      "start": "Port Qasim",
+      "end": "Korangi",
+      "length_m": 7810.62,
+      "distance_km": 7.811,
+      "travel_minutes": 7.21,
+      "estimated_cost_pkr": 373,
+      "geometry": [
+        [
+          67.21,
+          24.79
+        ],
+        [
+          67.1404,
+          24.8207
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-006",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:02",
+      "end_node_id": "karachi:25",
+      "start": "Malir Halt",
+      "end": "Drigh Road",
+      "length_m": 4886.71,
+      "distance_km": 4.887,
+      "travel_minutes": 4.511,
+      "estimated_cost_pkr": 233,
+      "geometry": [
+        [
+          67.1746,
+          24.8844
+        ],
+        [
+          67.1262,
+          24.8863
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-006-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:25",
+      "end_node_id": "karachi:02",
+      "start": "Drigh Road",
+      "end": "Malir Halt",
+      "length_m": 4886.71,
+      "distance_km": 4.887,
+      "travel_minutes": 4.511,
+      "estimated_cost_pkr": 233,
+      "geometry": [
+        [
+          67.1262,
+          24.8863
+        ],
+        [
+          67.1746,
+          24.8844
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-007",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:25",
+      "end_node_id": "karachi:24",
+      "start": "Drigh Road",
+      "end": "Karsaz",
+      "length_m": 2901.98,
+      "distance_km": 2.902,
+      "travel_minutes": 2.679,
+      "estimated_cost_pkr": 139,
+      "geometry": [
+        [
+          67.1262,
+          24.8863
+        ],
+        [
+          67.099,
+          24.8778
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-007-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:24",
+      "end_node_id": "karachi:25",
+      "start": "Karsaz",
+      "end": "Drigh Road",
+      "length_m": 2901.98,
+      "distance_km": 2.902,
+      "travel_minutes": 2.679,
+      "estimated_cost_pkr": 139,
+      "geometry": [
+        [
+          67.099,
+          24.8778
+        ],
+        [
+          67.1262,
+          24.8863
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-008",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:24",
+      "end_node_id": "karachi:21",
+      "start": "Karsaz",
+      "end": "Shahrah-e-Faisal",
+      "length_m": 1604.11,
+      "distance_km": 1.604,
+      "travel_minutes": 1.481,
+      "estimated_cost_pkr": 77,
+      "geometry": [
+        [
+          67.099,
+          24.8778
+        ],
+        [
+          67.0864,
+          24.869
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-008-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:24",
+      "start": "Shahrah-e-Faisal",
+      "end": "Karsaz",
+      "length_m": 1604.11,
+      "distance_km": 1.604,
+      "travel_minutes": 1.481,
+      "estimated_cost_pkr": 77,
+      "geometry": [
+        [
+          67.0864,
+          24.869
+        ],
+        [
+          67.099,
+          24.8778
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-009",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:22",
+      "start": "Shahrah-e-Faisal",
+      "end": "FTC",
+      "length_m": 3872.44,
+      "distance_km": 3.872,
+      "travel_minutes": 3.575,
+      "estimated_cost_pkr": 185,
+      "geometry": [
+        [
+          67.0864,
+          24.869
+        ],
+        [
+          67.0496,
+          24.8591
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-009-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:21",
+      "start": "FTC",
+      "end": "Shahrah-e-Faisal",
+      "length_m": 3872.44,
+      "distance_km": 3.872,
+      "travel_minutes": 3.575,
+      "estimated_cost_pkr": 185,
+      "geometry": [
+        [
+          67.0496,
+          24.8591
+        ],
+        [
+          67.0864,
+          24.869
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-010",
+      "name": "Shahrah-e-Faisal",
+      "highway": "primary",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:13",
+      "start": "FTC",
+      "end": "Saddar",
+      "length_m": 1897.58,
+      "distance_km": 1.898,
+      "travel_minutes": 2.07,
+      "estimated_cost_pkr": 92,
+      "geometry": [
+        [
+          67.0496,
+          24.8591
+        ],
+        [
+          67.0308,
+          24.8596
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-010-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "primary",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:22",
+      "start": "Saddar",
+      "end": "FTC",
+      "length_m": 1897.58,
+      "distance_km": 1.898,
+      "travel_minutes": 2.07,
+      "estimated_cost_pkr": 92,
+      "geometry": [
+        [
+          67.0308,
+          24.8596
+        ],
+        [
+          67.0496,
+          24.8591
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-011",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:16",
+      "start": "Saddar",
+      "end": "Numaish",
+      "length_m": 1603.93,
+      "distance_km": 1.604,
+      "travel_minutes": 1.75,
+      "estimated_cost_pkr": 77,
+      "geometry": [
+        [
+          67.0308,
+          24.8596
+        ],
+        [
+          67.0364,
+          24.8731
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-011-REV",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:16",
+      "end_node_id": "karachi:13",
+      "start": "Numaish",
+      "end": "Saddar",
+      "length_m": 1603.93,
+      "distance_km": 1.604,
+      "travel_minutes": 1.75,
+      "estimated_cost_pkr": 77,
+      "geometry": [
+        [
+          67.0364,
+          24.8731
+        ],
+        [
+          67.0308,
+          24.8596
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-012",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:17",
+      "start": "Saddar",
+      "end": "M.A. Jinnah Road",
+      "length_m": 1076.04,
+      "distance_km": 1.076,
+      "travel_minutes": 1.174,
+      "estimated_cost_pkr": 52,
+      "geometry": [
+        [
+          67.0308,
+          24.8596
+        ],
+        [
+          67.0209,
+          24.8632
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-012-REV",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:17",
+      "end_node_id": "karachi:13",
+      "start": "M.A. Jinnah Road",
+      "end": "Saddar",
+      "length_m": 1076.04,
+      "distance_km": 1.076,
+      "travel_minutes": 1.174,
+      "estimated_cost_pkr": 52,
+      "geometry": [
+        [
+          67.0209,
+          24.8632
+        ],
+        [
+          67.0308,
+          24.8596
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-013",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:17",
+      "end_node_id": "karachi:15",
+      "start": "M.A. Jinnah Road",
+      "end": "Burns Road",
+      "length_m": 822.15,
+      "distance_km": 0.822,
+      "travel_minutes": 0.897,
+      "estimated_cost_pkr": 40,
+      "geometry": [
+        [
+          67.0209,
+          24.8632
+        ],
+        [
+          67.015,
+          24.8581
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-013-REV",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:15",
+      "end_node_id": "karachi:17",
+      "start": "Burns Road",
+      "end": "M.A. Jinnah Road",
+      "length_m": 822.15,
+      "distance_km": 0.822,
+      "travel_minutes": 0.897,
+      "estimated_cost_pkr": 40,
+      "geometry": [
+        [
+          67.015,
+          24.8581
+        ],
+        [
+          67.0209,
+          24.8632
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-014",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:17",
+      "end_node_id": "karachi:16",
+      "start": "M.A. Jinnah Road",
+      "end": "Numaish",
+      "length_m": 1912.33,
+      "distance_km": 1.912,
+      "travel_minutes": 2.086,
+      "estimated_cost_pkr": 92,
+      "geometry": [
+        [
+          67.0209,
+          24.8632
+        ],
+        [
+          67.0364,
+          24.8731
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-014-REV",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:16",
+      "end_node_id": "karachi:17",
+      "start": "Numaish",
+      "end": "M.A. Jinnah Road",
+      "length_m": 1912.33,
+      "distance_km": 1.912,
+      "travel_minutes": 2.086,
+      "estimated_cost_pkr": 92,
+      "geometry": [
+        [
+          67.0364,
+          24.8731
+        ],
+        [
+          67.0209,
+          24.8632
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-015",
+      "name": "I.I. Chundrigar Road",
+      "highway": "primary",
+      "start_node_id": "karachi:15",
+      "end_node_id": "karachi:14",
+      "start": "Burns Road",
+      "end": "Merewether Tower",
+      "length_m": 2049.37,
+      "distance_km": 2.049,
+      "travel_minutes": 2.236,
+      "estimated_cost_pkr": 99,
+      "geometry": [
+        [
+          67.015,
+          24.8581
+        ],
+        [
+          66.9974,
+          24.8489
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-015-REV",
+      "name": "I.I. Chundrigar Road",
+      "highway": "primary",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:15",
+      "start": "Merewether Tower",
+      "end": "Burns Road",
+      "length_m": 2049.37,
+      "distance_km": 2.049,
+      "travel_minutes": 2.236,
+      "estimated_cost_pkr": 99,
+      "geometry": [
+        [
+          66.9974,
+          24.8489
+        ],
+        [
+          67.015,
+          24.8581
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-016",
+      "name": "Clifton Road",
+      "highway": "primary",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:10",
+      "start": "Merewether Tower",
+      "end": "Clifton",
+      "length_m": 4407.55,
+      "distance_km": 4.408,
+      "travel_minutes": 4.808,
+      "estimated_cost_pkr": 213,
+      "geometry": [
+        [
+          66.9974,
+          24.8489
+        ],
+        [
+          67.0262,
+          24.8191
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-016-REV",
+      "name": "Clifton Road",
+      "highway": "primary",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:14",
+      "start": "Clifton",
+      "end": "Merewether Tower",
+      "length_m": 4407.55,
+      "distance_km": 4.408,
+      "travel_minutes": 4.808,
+      "estimated_cost_pkr": 213,
+      "geometry": [
+        [
+          67.0262,
+          24.8191
+        ],
+        [
+          66.9974,
+          24.8489
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-017",
+      "name": "Mauripur Road",
+      "highway": "trunk",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:40",
+      "start": "Merewether Tower",
+      "end": "Lyari",
+      "length_m": 1725.91,
+      "distance_km": 1.726,
+      "travel_minutes": 1.593,
+      "estimated_cost_pkr": 82,
+      "geometry": [
+        [
+          66.9974,
+          24.8489
+        ],
+        [
+          66.9983,
+          24.8644
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-017-REV",
+      "name": "Mauripur Road",
+      "highway": "trunk",
+      "start_node_id": "karachi:40",
+      "end_node_id": "karachi:14",
+      "start": "Lyari",
+      "end": "Merewether Tower",
+      "length_m": 1725.91,
+      "distance_km": 1.726,
+      "travel_minutes": 1.593,
+      "estimated_cost_pkr": 82,
+      "geometry": [
+        [
+          66.9983,
+          24.8644
+        ],
+        [
+          66.9974,
+          24.8489
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-018",
+      "name": "Clifton Road",
+      "highway": "primary",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:12",
+      "start": "Clifton",
+      "end": "Teen Talwar",
+      "length_m": 1776.88,
+      "distance_km": 1.777,
+      "travel_minutes": 1.938,
+      "estimated_cost_pkr": 86,
+      "geometry": [
+        [
+          67.0262,
+          24.8191
+        ],
+        [
+          67.0336,
+          24.8336
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-018-REV",
+      "name": "Clifton Road",
+      "highway": "primary",
+      "start_node_id": "karachi:12",
+      "end_node_id": "karachi:10",
+      "start": "Teen Talwar",
+      "end": "Clifton",
+      "length_m": 1776.88,
+      "distance_km": 1.777,
+      "travel_minutes": 1.938,
+      "estimated_cost_pkr": 86,
+      "geometry": [
+        [
+          67.0336,
+          24.8336
+        ],
+        [
+          67.0262,
+          24.8191
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-019",
+      "name": "Clifton Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:12",
+      "end_node_id": "karachi:11",
+      "start": "Teen Talwar",
+      "end": "Boat Basin",
+      "length_m": 2055.33,
+      "distance_km": 2.055,
+      "travel_minutes": 3.083,
+      "estimated_cost_pkr": 102,
+      "geometry": [
+        [
+          67.0336,
+          24.8336
+        ],
+        [
+          67.0183,
+          24.8214
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-019-REV",
+      "name": "Clifton Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:11",
+      "end_node_id": "karachi:12",
+      "start": "Boat Basin",
+      "end": "Teen Talwar",
+      "length_m": 2055.33,
+      "distance_km": 2.055,
+      "travel_minutes": 3.083,
+      "estimated_cost_pkr": 102,
+      "geometry": [
+        [
+          67.0183,
+          24.8214
+        ],
+        [
+          67.0336,
+          24.8336
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-020",
+      "name": "Korangi Road",
+      "highway": "primary",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:07",
+      "start": "Clifton",
+      "end": "DHA",
+      "length_m": 3770.36,
+      "distance_km": 3.77,
+      "travel_minutes": 4.113,
+      "estimated_cost_pkr": 182,
+      "geometry": [
+        [
+          67.0262,
+          24.8191
+        ],
+        [
+          67.0589,
+          24.8355
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-020-REV",
+      "name": "Korangi Road",
+      "highway": "primary",
+      "start_node_id": "karachi:07",
+      "end_node_id": "karachi:10",
+      "start": "DHA",
+      "end": "Clifton",
+      "length_m": 3770.36,
+      "distance_km": 3.77,
+      "travel_minutes": 4.113,
+      "estimated_cost_pkr": 182,
+      "geometry": [
+        [
+          67.0589,
+          24.8355
+        ],
+        [
+          67.0262,
+          24.8191
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-021",
+      "name": "Korangi Road",
+      "highway": "primary",
+      "start_node_id": "karachi:07",
+      "end_node_id": "karachi:08",
+      "start": "DHA",
+      "end": "DHA Phase 5",
+      "length_m": 3476.29,
+      "distance_km": 3.476,
+      "travel_minutes": 3.792,
+      "estimated_cost_pkr": 168,
+      "geometry": [
+        [
+          67.0589,
+          24.8355
+        ],
+        [
+          67.0445,
+          24.8071
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-021-REV",
+      "name": "Korangi Road",
+      "highway": "primary",
+      "start_node_id": "karachi:08",
+      "end_node_id": "karachi:07",
+      "start": "DHA Phase 5",
+      "end": "DHA",
+      "length_m": 3476.29,
+      "distance_km": 3.476,
+      "travel_minutes": 3.792,
+      "estimated_cost_pkr": 168,
+      "geometry": [
+        [
+          67.0445,
+          24.8071
+        ],
+        [
+          67.0589,
+          24.8355
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-022",
+      "name": "Sea View Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:08",
+      "end_node_id": "karachi:09",
+      "start": "DHA Phase 5",
+      "end": "Sea View",
+      "length_m": 4203.41,
+      "distance_km": 4.203,
+      "travel_minutes": 6.305,
+      "estimated_cost_pkr": 208,
+      "geometry": [
+        [
+          67.0445,
+          24.8071
+        ],
+        [
+          67.0605,
+          24.7722
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-022-REV",
+      "name": "Sea View Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:09",
+      "end_node_id": "karachi:08",
+      "start": "Sea View",
+      "end": "DHA Phase 5",
+      "length_m": 4203.41,
+      "distance_km": 4.203,
+      "travel_minutes": 6.305,
+      "estimated_cost_pkr": 208,
+      "geometry": [
+        [
+          67.0605,
+          24.7722
+        ],
+        [
+          67.0445,
+          24.8071
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-023",
+      "name": "Clifton Road",
+      "highway": "primary",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:10",
+      "start": "Saddar",
+      "end": "Clifton",
+      "length_m": 4527.25,
+      "distance_km": 4.527,
+      "travel_minutes": 4.939,
+      "estimated_cost_pkr": 219,
+      "geometry": [
+        [
+          67.0308,
+          24.8596
+        ],
+        [
+          67.0262,
+          24.8191
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-023-REV",
+      "name": "Clifton Road",
+      "highway": "primary",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:13",
+      "start": "Clifton",
+      "end": "Saddar",
+      "length_m": 4527.25,
+      "distance_km": 4.527,
+      "travel_minutes": 4.939,
+      "estimated_cost_pkr": 219,
+      "geometry": [
+        [
+          67.0262,
+          24.8191
+        ],
+        [
+          67.0308,
+          24.8596
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-024",
+      "name": "Garden Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:18",
+      "start": "Saddar",
+      "end": "Garden",
+      "length_m": 2490.79,
+      "distance_km": 2.491,
+      "travel_minutes": 3.736,
+      "estimated_cost_pkr": 123,
+      "geometry": [
+        [
+          67.0308,
+          24.8596
+        ],
+        [
+          67.0309,
+          24.882
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-024-REV",
+      "name": "Garden Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:18",
+      "end_node_id": "karachi:13",
+      "start": "Garden",
+      "end": "Saddar",
+      "length_m": 2490.79,
+      "distance_km": 2.491,
+      "travel_minutes": 3.736,
+      "estimated_cost_pkr": 123,
+      "geometry": [
+        [
+          67.0309,
+          24.882
+        ],
+        [
+          67.0308,
+          24.8596
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-025",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:18",
+      "end_node_id": "karachi:33",
+      "start": "Garden",
+      "end": "Nazimabad",
+      "length_m": 2657.64,
+      "distance_km": 2.658,
+      "travel_minutes": 2.899,
+      "estimated_cost_pkr": 128,
+      "geometry": [
+        [
+          67.0309,
+          24.882
+        ],
+        [
+          67.0307,
+          24.9059
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-025-REV",
+      "name": "M.A. Jinnah Road",
+      "highway": "primary",
+      "start_node_id": "karachi:33",
+      "end_node_id": "karachi:18",
+      "start": "Nazimabad",
+      "end": "Garden",
+      "length_m": 2657.64,
+      "distance_km": 2.658,
+      "travel_minutes": 2.899,
+      "estimated_cost_pkr": 128,
+      "geometry": [
+        [
+          67.0307,
+          24.9059
+        ],
+        [
+          67.0309,
+          24.882
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-026",
+      "name": "Hyderi Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:18",
+      "end_node_id": "karachi:32",
+      "start": "Garden",
+      "end": "North Nazimabad",
+      "length_m": 6937.36,
+      "distance_km": 6.937,
+      "travel_minutes": 10.406,
+      "estimated_cost_pkr": 343,
+      "geometry": [
+        [
+          67.0309,
+          24.882
+        ],
+        [
+          67.0477,
+          24.9425
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-026-REV",
+      "name": "Hyderi Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:32",
+      "end_node_id": "karachi:18",
+      "start": "North Nazimabad",
+      "end": "Garden",
+      "length_m": 6937.36,
+      "distance_km": 6.937,
+      "travel_minutes": 10.406,
+      "estimated_cost_pkr": 343,
+      "geometry": [
+        [
+          67.0477,
+          24.9425
+        ],
+        [
+          67.0309,
+          24.882
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-027",
+      "name": "Shahrah-e-Sher Shah",
+      "highway": "primary",
+      "start_node_id": "karachi:32",
+      "end_node_id": "karachi:35",
+      "start": "North Nazimabad",
+      "end": "Federal B Area",
+      "length_m": 2853.76,
+      "distance_km": 2.854,
+      "travel_minutes": 3.113,
+      "estimated_cost_pkr": 138,
+      "geometry": [
+        [
+          67.0477,
+          24.9425
+        ],
+        [
+          67.069,
+          24.9256
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-027-REV",
+      "name": "Shahrah-e-Sher Shah",
+      "highway": "primary",
+      "start_node_id": "karachi:35",
+      "end_node_id": "karachi:32",
+      "start": "Federal B Area",
+      "end": "North Nazimabad",
+      "length_m": 2853.76,
+      "distance_km": 2.854,
+      "travel_minutes": 3.113,
+      "estimated_cost_pkr": 138,
+      "geometry": [
+        [
+          67.069,
+          24.9256
+        ],
+        [
+          67.0477,
+          24.9425
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-028",
+      "name": "Lyari Expressway",
+      "highway": "primary",
+      "start_node_id": "karachi:35",
+      "end_node_id": "karachi:36",
+      "start": "Federal B Area",
+      "end": "Gulberg",
+      "length_m": 784.02,
+      "distance_km": 0.784,
+      "travel_minutes": 0.855,
+      "estimated_cost_pkr": 38,
+      "geometry": [
+        [
+          67.069,
+          24.9256
+        ],
+        [
+          67.0706,
+          24.9325
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-028-REV",
+      "name": "Lyari Expressway",
+      "highway": "primary",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:35",
+      "start": "Gulberg",
+      "end": "Federal B Area",
+      "length_m": 784.02,
+      "distance_km": 0.784,
+      "travel_minutes": 0.855,
+      "estimated_cost_pkr": 38,
+      "geometry": [
+        [
+          67.0706,
+          24.9325
+        ],
+        [
+          67.069,
+          24.9256
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-029",
+      "name": "Surjani Road",
+      "highway": "primary",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:38",
+      "start": "Gulberg",
+      "end": "Surjani Town",
+      "length_m": 10345.97,
+      "distance_km": 10.346,
+      "travel_minutes": 11.287,
+      "estimated_cost_pkr": 499,
+      "geometry": [
+        [
+          67.0706,
+          24.9325
+        ],
+        [
+          67.0649,
+          25.0254
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-029-REV",
+      "name": "Surjani Road",
+      "highway": "primary",
+      "start_node_id": "karachi:38",
+      "end_node_id": "karachi:36",
+      "start": "Surjani Town",
+      "end": "Gulberg",
+      "length_m": 10345.97,
+      "distance_km": 10.346,
+      "travel_minutes": 11.287,
+      "estimated_cost_pkr": 499,
+      "geometry": [
+        [
+          67.0649,
+          25.0254
+        ],
+        [
+          67.0706,
+          24.9325
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-030",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:26",
+      "start": "Gulberg",
+      "end": "Gulshan-e-Iqbal",
+      "length_m": 4032.36,
+      "distance_km": 4.032,
+      "travel_minutes": 4.399,
+      "estimated_cost_pkr": 195,
+      "geometry": [
+        [
+          67.0706,
+          24.9325
+        ],
+        [
+          67.0987,
+          24.9067
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-030-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:26",
+      "end_node_id": "karachi:36",
+      "start": "Gulshan-e-Iqbal",
+      "end": "Gulberg",
+      "length_m": 4032.36,
+      "distance_km": 4.032,
+      "travel_minutes": 4.399,
+      "estimated_cost_pkr": 195,
+      "geometry": [
+        [
+          67.0987,
+          24.9067
+        ],
+        [
+          67.0706,
+          24.9325
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-031",
+      "name": "Super Highway",
+      "highway": "trunk",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:37",
+      "start": "Gulberg",
+      "end": "Sohrab Goth",
+      "length_m": 3847.86,
+      "distance_km": 3.848,
+      "travel_minutes": 3.552,
+      "estimated_cost_pkr": 184,
+      "geometry": [
+        [
+          67.0706,
+          24.9325
+        ],
+        [
+          67.0982,
+          24.9564
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-031-REV",
+      "name": "Super Highway",
+      "highway": "trunk",
+      "start_node_id": "karachi:37",
+      "end_node_id": "karachi:36",
+      "start": "Sohrab Goth",
+      "end": "Gulberg",
+      "length_m": 3847.86,
+      "distance_km": 3.848,
+      "travel_minutes": 3.552,
+      "estimated_cost_pkr": 184,
+      "geometry": [
+        [
+          67.0982,
+          24.9564
+        ],
+        [
+          67.0706,
+          24.9325
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-032",
+      "name": "Rashid Minhas Road",
+      "highway": "primary",
+      "start_node_id": "karachi:37",
+      "end_node_id": "karachi:27",
+      "start": "Sohrab Goth",
+      "end": "Gulistan-e-Johar",
+      "length_m": 5407.86,
+      "distance_km": 5.408,
+      "travel_minutes": 5.899,
+      "estimated_cost_pkr": 261,
+      "geometry": [
+        [
+          67.0982,
+          24.9564
+        ],
+        [
+          67.1382,
+          24.924
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-032-REV",
+      "name": "Rashid Minhas Road",
+      "highway": "primary",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:37",
+      "start": "Gulistan-e-Johar",
+      "end": "Sohrab Goth",
+      "length_m": 5407.86,
+      "distance_km": 5.408,
+      "travel_minutes": 5.899,
+      "estimated_cost_pkr": 261,
+      "geometry": [
+        [
+          67.1382,
+          24.924
+        ],
+        [
+          67.0982,
+          24.9564
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-033",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:37",
+      "end_node_id": "karachi:26",
+      "start": "Sohrab Goth",
+      "end": "Gulshan-e-Iqbal",
+      "length_m": 5526.62,
+      "distance_km": 5.527,
+      "travel_minutes": 6.029,
+      "estimated_cost_pkr": 267,
+      "geometry": [
+        [
+          67.0982,
+          24.9564
+        ],
+        [
+          67.0987,
+          24.9067
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-033-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:26",
+      "end_node_id": "karachi:37",
+      "start": "Gulshan-e-Iqbal",
+      "end": "Sohrab Goth",
+      "length_m": 5526.62,
+      "distance_km": 5.527,
+      "travel_minutes": 6.029,
+      "estimated_cost_pkr": 267,
+      "geometry": [
+        [
+          67.0987,
+          24.9067
+        ],
+        [
+          67.0982,
+          24.9564
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-034",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:28",
+      "start": "Gulistan-e-Johar",
+      "end": "Safari Park",
+      "length_m": 2730.4,
+      "distance_km": 2.73,
+      "travel_minutes": 2.979,
+      "estimated_cost_pkr": 132,
+      "geometry": [
+        [
+          67.1382,
+          24.924
+        ],
+        [
+          67.1114,
+          24.9205
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-034-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:28",
+      "end_node_id": "karachi:27",
+      "start": "Safari Park",
+      "end": "Gulistan-e-Johar",
+      "length_m": 2730.4,
+      "distance_km": 2.73,
+      "travel_minutes": 2.979,
+      "estimated_cost_pkr": 132,
+      "geometry": [
+        [
+          67.1114,
+          24.9205
+        ],
+        [
+          67.1382,
+          24.924
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-035",
+      "name": "Gulistan-e-Johar Road",
+      "highway": "primary",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:25",
+      "start": "Gulistan-e-Johar",
+      "end": "Drigh Road",
+      "length_m": 4363.25,
+      "distance_km": 4.363,
+      "travel_minutes": 4.76,
+      "estimated_cost_pkr": 211,
+      "geometry": [
+        [
+          67.1382,
+          24.924
+        ],
+        [
+          67.1262,
+          24.8863
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-035-REV",
+      "name": "Gulistan-e-Johar Road",
+      "highway": "primary",
+      "start_node_id": "karachi:25",
+      "end_node_id": "karachi:27",
+      "start": "Drigh Road",
+      "end": "Gulistan-e-Johar",
+      "length_m": 4363.25,
+      "distance_km": 4.363,
+      "travel_minutes": 4.76,
+      "estimated_cost_pkr": 211,
+      "geometry": [
+        [
+          67.1262,
+          24.8863
+        ],
+        [
+          67.1382,
+          24.924
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-036",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:26",
+      "end_node_id": "karachi:29",
+      "start": "Gulshan-e-Iqbal",
+      "end": "University Road",
+      "length_m": 1049.81,
+      "distance_km": 1.05,
+      "travel_minutes": 1.145,
+      "estimated_cost_pkr": 51,
+      "geometry": [
+        [
+          67.0987,
+          24.9067
+        ],
+        [
+          67.093,
+          24.9146
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-036-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:26",
+      "start": "University Road",
+      "end": "Gulshan-e-Iqbal",
+      "length_m": 1049.81,
+      "distance_km": 1.05,
+      "travel_minutes": 1.145,
+      "estimated_cost_pkr": 51,
+      "geometry": [
+        [
+          67.093,
+          24.9146
+        ],
+        [
+          67.0987,
+          24.9067
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-037",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:30",
+      "start": "University Road",
+      "end": "NIPA",
+      "length_m": 545.5,
+      "distance_km": 0.545,
+      "travel_minutes": 0.595,
+      "estimated_cost_pkr": 26,
+      "geometry": [
+        [
+          67.093,
+          24.9146
+        ],
+        [
+          67.0971,
+          24.9178
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-037-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:30",
+      "end_node_id": "karachi:29",
+      "start": "NIPA",
+      "end": "University Road",
+      "length_m": 545.5,
+      "distance_km": 0.545,
+      "travel_minutes": 0.595,
+      "estimated_cost_pkr": 26,
+      "geometry": [
+        [
+          67.0971,
+          24.9178
+        ],
+        [
+          67.093,
+          24.9146
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-038",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:30",
+      "end_node_id": "karachi:28",
+      "start": "NIPA",
+      "end": "Safari Park",
+      "length_m": 1472.98,
+      "distance_km": 1.473,
+      "travel_minutes": 1.607,
+      "estimated_cost_pkr": 71,
+      "geometry": [
+        [
+          67.0971,
+          24.9178
+        ],
+        [
+          67.1114,
+          24.9205
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-038-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:28",
+      "end_node_id": "karachi:30",
+      "start": "Safari Park",
+      "end": "NIPA",
+      "length_m": 1472.98,
+      "distance_km": 1.473,
+      "travel_minutes": 1.607,
+      "estimated_cost_pkr": 71,
+      "geometry": [
+        [
+          67.1114,
+          24.9205
+        ],
+        [
+          67.0971,
+          24.9178
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-039",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:27",
+      "start": "University Road",
+      "end": "Gulistan-e-Johar",
+      "length_m": 4676.41,
+      "distance_km": 4.676,
+      "travel_minutes": 5.102,
+      "estimated_cost_pkr": 226,
+      "geometry": [
+        [
+          67.093,
+          24.9146
+        ],
+        [
+          67.1382,
+          24.924
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-039-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:29",
+      "start": "Gulistan-e-Johar",
+      "end": "University Road",
+      "length_m": 4676.41,
+      "distance_km": 4.676,
+      "travel_minutes": 5.102,
+      "estimated_cost_pkr": 226,
+      "geometry": [
+        [
+          67.1382,
+          24.924
+        ],
+        [
+          67.093,
+          24.9146
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-040",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:31",
+      "start": "University Road",
+      "end": "Hassan Square",
+      "length_m": 2415.03,
+      "distance_km": 2.415,
+      "travel_minutes": 2.635,
+      "estimated_cost_pkr": 117,
+      "geometry": [
+        [
+          67.093,
+          24.9146
+        ],
+        [
+          67.0739,
+          24.9015
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-040-REV",
+      "name": "University Road",
+      "highway": "primary",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:29",
+      "start": "Hassan Square",
+      "end": "University Road",
+      "length_m": 2415.03,
+      "distance_km": 2.415,
+      "travel_minutes": 2.635,
+      "estimated_cost_pkr": 117,
+      "geometry": [
+        [
+          67.0739,
+          24.9015
+        ],
+        [
+          67.093,
+          24.9146
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-041",
+      "name": "Sir Shah Suleman Road",
+      "highway": "primary",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:21",
+      "start": "Hassan Square",
+      "end": "Shahrah-e-Faisal",
+      "length_m": 3827.48,
+      "distance_km": 3.827,
+      "travel_minutes": 4.175,
+      "estimated_cost_pkr": 185,
+      "geometry": [
+        [
+          67.0739,
+          24.9015
+        ],
+        [
+          67.0864,
+          24.869
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-041-REV",
+      "name": "Sir Shah Suleman Road",
+      "highway": "primary",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:31",
+      "start": "Shahrah-e-Faisal",
+      "end": "Hassan Square",
+      "length_m": 3827.48,
+      "distance_km": 3.827,
+      "travel_minutes": 4.175,
+      "estimated_cost_pkr": 185,
+      "geometry": [
+        [
+          67.0864,
+          24.869
+        ],
+        [
+          67.0739,
+          24.9015
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-042",
+      "name": "Shaheed-e-Millat Road",
+      "highway": "primary",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:22",
+      "start": "Hassan Square",
+      "end": "FTC",
+      "length_m": 5313.82,
+      "distance_km": 5.314,
+      "travel_minutes": 5.797,
+      "estimated_cost_pkr": 257,
+      "geometry": [
+        [
+          67.0739,
+          24.9015
+        ],
+        [
+          67.0496,
+          24.8591
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-042-REV",
+      "name": "Shaheed-e-Millat Road",
+      "highway": "primary",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:31",
+      "start": "FTC",
+      "end": "Hassan Square",
+      "length_m": 5313.82,
+      "distance_km": 5.314,
+      "travel_minutes": 5.797,
+      "estimated_cost_pkr": 257,
+      "geometry": [
+        [
+          67.0496,
+          24.8591
+        ],
+        [
+          67.0739,
+          24.9015
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-043",
+      "name": "Shaheed-e-Millat Road",
+      "highway": "primary",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:19",
+      "start": "Hassan Square",
+      "end": "PECHS",
+      "length_m": 3976.88,
+      "distance_km": 3.977,
+      "travel_minutes": 4.338,
+      "estimated_cost_pkr": 192,
+      "geometry": [
+        [
+          67.0739,
+          24.9015
+        ],
+        [
+          67.0587,
+          24.8685
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-043-REV",
+      "name": "Shaheed-e-Millat Road",
+      "highway": "primary",
+      "start_node_id": "karachi:19",
+      "end_node_id": "karachi:31",
+      "start": "PECHS",
+      "end": "Hassan Square",
+      "length_m": 3976.88,
+      "distance_km": 3.977,
+      "travel_minutes": 4.338,
+      "estimated_cost_pkr": 192,
+      "geometry": [
+        [
+          67.0587,
+          24.8685
+        ],
+        [
+          67.0739,
+          24.9015
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-044",
+      "name": "Shaheed-e-Millat Road",
+      "highway": "primary",
+      "start_node_id": "karachi:19",
+      "end_node_id": "karachi:23",
+      "start": "PECHS",
+      "end": "Nursery",
+      "length_m": 901.1,
+      "distance_km": 0.901,
+      "travel_minutes": 0.983,
+      "estimated_cost_pkr": 43,
+      "geometry": [
+        [
+          67.0587,
+          24.8685
+        ],
+        [
+          67.0618,
+          24.8609
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-044-REV",
+      "name": "Shaheed-e-Millat Road",
+      "highway": "primary",
+      "start_node_id": "karachi:23",
+      "end_node_id": "karachi:19",
+      "start": "Nursery",
+      "end": "PECHS",
+      "length_m": 901.1,
+      "distance_km": 0.901,
+      "travel_minutes": 0.983,
+      "estimated_cost_pkr": 43,
+      "geometry": [
+        [
+          67.0618,
+          24.8609
+        ],
+        [
+          67.0587,
+          24.8685
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-045",
+      "name": "Bahadurabad Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:23",
+      "end_node_id": "karachi:20",
+      "start": "Nursery",
+      "end": "Bahadurabad",
+      "length_m": 2106.14,
+      "distance_km": 2.106,
+      "travel_minutes": 3.159,
+      "estimated_cost_pkr": 104,
+      "geometry": [
+        [
+          67.0618,
+          24.8609
+        ],
+        [
+          67.0703,
+          24.8782
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-045-REV",
+      "name": "Bahadurabad Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:20",
+      "end_node_id": "karachi:23",
+      "start": "Bahadurabad",
+      "end": "Nursery",
+      "length_m": 2106.14,
+      "distance_km": 2.106,
+      "travel_minutes": 3.159,
+      "estimated_cost_pkr": 104,
+      "geometry": [
+        [
+          67.0703,
+          24.8782
+        ],
+        [
+          67.0618,
+          24.8609
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-046",
+      "name": "Shahrah-e-Faisal",
+      "highway": "primary",
+      "start_node_id": "karachi:20",
+      "end_node_id": "karachi:21",
+      "start": "Bahadurabad",
+      "end": "Shahrah-e-Faisal",
+      "length_m": 1919.49,
+      "distance_km": 1.919,
+      "travel_minutes": 2.094,
+      "estimated_cost_pkr": 93,
+      "geometry": [
+        [
+          67.0703,
+          24.8782
+        ],
+        [
+          67.0864,
+          24.869
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-046-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "primary",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:20",
+      "start": "Shahrah-e-Faisal",
+      "end": "Bahadurabad",
+      "length_m": 1919.49,
+      "distance_km": 1.919,
+      "travel_minutes": 2.094,
+      "estimated_cost_pkr": 93,
+      "geometry": [
+        [
+          67.0864,
+          24.869
+        ],
+        [
+          67.0703,
+          24.8782
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-047",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:19",
+      "end_node_id": "karachi:24",
+      "start": "PECHS",
+      "end": "Karsaz",
+      "length_m": 4194.95,
+      "distance_km": 4.195,
+      "travel_minutes": 3.872,
+      "estimated_cost_pkr": 200,
+      "geometry": [
+        [
+          67.0587,
+          24.8685
+        ],
+        [
+          67.099,
+          24.8778
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-047-REV",
+      "name": "Shahrah-e-Faisal",
+      "highway": "trunk",
+      "start_node_id": "karachi:24",
+      "end_node_id": "karachi:19",
+      "start": "Karsaz",
+      "end": "PECHS",
+      "length_m": 4194.95,
+      "distance_km": 4.195,
+      "travel_minutes": 3.872,
+      "estimated_cost_pkr": 200,
+      "geometry": [
+        [
+          67.099,
+          24.8778
+        ],
+        [
+          67.0587,
+          24.8685
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-048",
+      "name": "Sir Shah Suleman Road",
+      "highway": "primary",
+      "start_node_id": "karachi:16",
+      "end_node_id": "karachi:34",
+      "start": "Numaish",
+      "end": "Liaquatabad",
+      "length_m": 3332.13,
+      "distance_km": 3.332,
+      "travel_minutes": 3.635,
+      "estimated_cost_pkr": 161,
+      "geometry": [
+        [
+          67.0364,
+          24.8731
+        ],
+        [
+          67.0386,
+          24.903
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-048-REV",
+      "name": "Sir Shah Suleman Road",
+      "highway": "primary",
+      "start_node_id": "karachi:34",
+      "end_node_id": "karachi:16",
+      "start": "Liaquatabad",
+      "end": "Numaish",
+      "length_m": 3332.13,
+      "distance_km": 3.332,
+      "travel_minutes": 3.635,
+      "estimated_cost_pkr": 161,
+      "geometry": [
+        [
+          67.0386,
+          24.903
+        ],
+        [
+          67.0364,
+          24.8731
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-049",
+      "name": "Liaquatabad Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:34",
+      "end_node_id": "karachi:33",
+      "start": "Liaquatabad",
+      "end": "Nazimabad",
+      "length_m": 859.54,
+      "distance_km": 0.86,
+      "travel_minutes": 1.289,
+      "estimated_cost_pkr": 43,
+      "geometry": [
+        [
+          67.0386,
+          24.903
+        ],
+        [
+          67.0307,
+          24.9059
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-049-REV",
+      "name": "Liaquatabad Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:33",
+      "end_node_id": "karachi:34",
+      "start": "Nazimabad",
+      "end": "Liaquatabad",
+      "length_m": 859.54,
+      "distance_km": 0.86,
+      "travel_minutes": 1.289,
+      "estimated_cost_pkr": 43,
+      "geometry": [
+        [
+          67.0307,
+          24.9059
+        ],
+        [
+          67.0386,
+          24.903
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-050",
+      "name": "Manghopir Road",
+      "highway": "primary",
+      "start_node_id": "karachi:33",
+      "end_node_id": "karachi:39",
+      "start": "Nazimabad",
+      "end": "SITE Area",
+      "length_m": 2572.04,
+      "distance_km": 2.572,
+      "travel_minutes": 2.806,
+      "estimated_cost_pkr": 124,
+      "geometry": [
+        [
+          67.0307,
+          24.9059
+        ],
+        [
+          67.0065,
+          24.9132
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-050-REV",
+      "name": "Manghopir Road",
+      "highway": "primary",
+      "start_node_id": "karachi:39",
+      "end_node_id": "karachi:33",
+      "start": "SITE Area",
+      "end": "Nazimabad",
+      "length_m": 2572.04,
+      "distance_km": 2.572,
+      "travel_minutes": 2.806,
+      "estimated_cost_pkr": 124,
+      "geometry": [
+        [
+          67.0065,
+          24.9132
+        ],
+        [
+          67.0307,
+          24.9059
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-051",
+      "name": "I.I. Chundrigar Road",
+      "highway": "primary",
+      "start_node_id": "karachi:39",
+      "end_node_id": "karachi:13",
+      "start": "SITE Area",
+      "end": "Saddar",
+      "length_m": 6444.4,
+      "distance_km": 6.444,
+      "travel_minutes": 7.03,
+      "estimated_cost_pkr": 311,
+      "geometry": [
+        [
+          67.0065,
+          24.9132
+        ],
+        [
+          67.0308,
+          24.8596
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-051-REV",
+      "name": "I.I. Chundrigar Road",
+      "highway": "primary",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:39",
+      "start": "Saddar",
+      "end": "SITE Area",
+      "length_m": 6444.4,
+      "distance_km": 6.444,
+      "travel_minutes": 7.03,
+      "estimated_cost_pkr": 311,
+      "geometry": [
+        [
+          67.0308,
+          24.8596
+        ],
+        [
+          67.0065,
+          24.9132
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-052",
+      "name": "Lyari Expressway",
+      "highway": "primary",
+      "start_node_id": "karachi:39",
+      "end_node_id": "karachi:40",
+      "start": "SITE Area",
+      "end": "Lyari",
+      "length_m": 5488.99,
+      "distance_km": 5.489,
+      "travel_minutes": 5.988,
+      "estimated_cost_pkr": 265,
+      "geometry": [
+        [
+          67.0065,
+          24.9132
+        ],
+        [
+          66.9983,
+          24.8644
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-052-REV",
+      "name": "Lyari Expressway",
+      "highway": "primary",
+      "start_node_id": "karachi:40",
+      "end_node_id": "karachi:39",
+      "start": "Lyari",
+      "end": "SITE Area",
+      "length_m": 5488.99,
+      "distance_km": 5.489,
+      "travel_minutes": 5.988,
+      "estimated_cost_pkr": 265,
+      "geometry": [
+        [
+          66.9983,
+          24.8644
+        ],
+        [
+          67.0065,
+          24.9132
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-053",
+      "name": "Maripur Road",
+      "highway": "primary",
+      "start_node_id": "karachi:40",
+      "end_node_id": "karachi:14",
+      "start": "Lyari",
+      "end": "Merewether Tower",
+      "length_m": 1725.91,
+      "distance_km": 1.726,
+      "travel_minutes": 1.883,
+      "estimated_cost_pkr": 83,
+      "geometry": [
+        [
+          66.9983,
+          24.8644
+        ],
+        [
+          66.9974,
+          24.8489
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-053-REV",
+      "name": "Maripur Road",
+      "highway": "primary",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:40",
+      "start": "Merewether Tower",
+      "end": "Lyari",
+      "length_m": 1725.91,
+      "distance_km": 1.726,
+      "travel_minutes": 1.883,
+      "estimated_cost_pkr": 83,
+      "geometry": [
+        [
+          66.9974,
+          24.8489
+        ],
+        [
+          66.9983,
+          24.8644
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-054",
+      "name": "Bahadurabad Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:20",
+      "end_node_id": "karachi:22",
+      "start": "Bahadurabad",
+      "end": "FTC",
+      "length_m": 2978.53,
+      "distance_km": 2.979,
+      "travel_minutes": 4.468,
+      "estimated_cost_pkr": 147,
+      "geometry": [
+        [
+          67.0703,
+          24.8782
+        ],
+        [
+          67.0496,
+          24.8591
+        ]
+      ]
+    },
+    {
+      "road_id": "KARACHI-R-054-REV",
+      "name": "Bahadurabad Road",
+      "highway": "secondary",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:20",
+      "start": "FTC",
+      "end": "Bahadurabad",
+      "length_m": 2978.53,
+      "distance_km": 2.979,
+      "travel_minutes": 4.468,
+      "estimated_cost_pkr": 147,
+      "geometry": [
+        [
+          67.0496,
+          24.8591
+        ],
+        [
+          67.0703,
+          24.8782
+        ]
+      ]
+    }
+  ],
+  "arcs": [
+    {
+      "road_id": "KARACHI-R-001",
+      "start_node_id": "karachi:01",
+      "end_node_id": "karachi:02"
+    },
+    {
+      "road_id": "KARACHI-R-001-REV",
+      "start_node_id": "karachi:02",
+      "end_node_id": "karachi:01"
+    },
+    {
+      "road_id": "KARACHI-R-002",
+      "start_node_id": "karachi:02",
+      "end_node_id": "karachi:03"
+    },
+    {
+      "road_id": "KARACHI-R-002-REV",
+      "start_node_id": "karachi:03",
+      "end_node_id": "karachi:02"
+    },
+    {
+      "road_id": "KARACHI-R-003",
+      "start_node_id": "karachi:03",
+      "end_node_id": "karachi:04"
+    },
+    {
+      "road_id": "KARACHI-R-003-REV",
+      "start_node_id": "karachi:04",
+      "end_node_id": "karachi:03"
+    },
+    {
+      "road_id": "KARACHI-R-004",
+      "start_node_id": "karachi:04",
+      "end_node_id": "karachi:05"
+    },
+    {
+      "road_id": "KARACHI-R-004-REV",
+      "start_node_id": "karachi:05",
+      "end_node_id": "karachi:04"
+    },
+    {
+      "road_id": "KARACHI-R-005",
+      "start_node_id": "karachi:05",
+      "end_node_id": "karachi:06"
+    },
+    {
+      "road_id": "KARACHI-R-005-REV",
+      "start_node_id": "karachi:06",
+      "end_node_id": "karachi:05"
+    },
+    {
+      "road_id": "KARACHI-R-006",
+      "start_node_id": "karachi:02",
+      "end_node_id": "karachi:25"
+    },
+    {
+      "road_id": "KARACHI-R-006-REV",
+      "start_node_id": "karachi:25",
+      "end_node_id": "karachi:02"
+    },
+    {
+      "road_id": "KARACHI-R-007",
+      "start_node_id": "karachi:25",
+      "end_node_id": "karachi:24"
+    },
+    {
+      "road_id": "KARACHI-R-007-REV",
+      "start_node_id": "karachi:24",
+      "end_node_id": "karachi:25"
+    },
+    {
+      "road_id": "KARACHI-R-008",
+      "start_node_id": "karachi:24",
+      "end_node_id": "karachi:21"
+    },
+    {
+      "road_id": "KARACHI-R-008-REV",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:24"
+    },
+    {
+      "road_id": "KARACHI-R-009",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:22"
+    },
+    {
+      "road_id": "KARACHI-R-009-REV",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:21"
+    },
+    {
+      "road_id": "KARACHI-R-010",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:13"
+    },
+    {
+      "road_id": "KARACHI-R-010-REV",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:22"
+    },
+    {
+      "road_id": "KARACHI-R-011",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:16"
+    },
+    {
+      "road_id": "KARACHI-R-011-REV",
+      "start_node_id": "karachi:16",
+      "end_node_id": "karachi:13"
+    },
+    {
+      "road_id": "KARACHI-R-012",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:17"
+    },
+    {
+      "road_id": "KARACHI-R-012-REV",
+      "start_node_id": "karachi:17",
+      "end_node_id": "karachi:13"
+    },
+    {
+      "road_id": "KARACHI-R-013",
+      "start_node_id": "karachi:17",
+      "end_node_id": "karachi:15"
+    },
+    {
+      "road_id": "KARACHI-R-013-REV",
+      "start_node_id": "karachi:15",
+      "end_node_id": "karachi:17"
+    },
+    {
+      "road_id": "KARACHI-R-014",
+      "start_node_id": "karachi:17",
+      "end_node_id": "karachi:16"
+    },
+    {
+      "road_id": "KARACHI-R-014-REV",
+      "start_node_id": "karachi:16",
+      "end_node_id": "karachi:17"
+    },
+    {
+      "road_id": "KARACHI-R-015",
+      "start_node_id": "karachi:15",
+      "end_node_id": "karachi:14"
+    },
+    {
+      "road_id": "KARACHI-R-015-REV",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:15"
+    },
+    {
+      "road_id": "KARACHI-R-016",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:10"
+    },
+    {
+      "road_id": "KARACHI-R-016-REV",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:14"
+    },
+    {
+      "road_id": "KARACHI-R-017",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:40"
+    },
+    {
+      "road_id": "KARACHI-R-017-REV",
+      "start_node_id": "karachi:40",
+      "end_node_id": "karachi:14"
+    },
+    {
+      "road_id": "KARACHI-R-018",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:12"
+    },
+    {
+      "road_id": "KARACHI-R-018-REV",
+      "start_node_id": "karachi:12",
+      "end_node_id": "karachi:10"
+    },
+    {
+      "road_id": "KARACHI-R-019",
+      "start_node_id": "karachi:12",
+      "end_node_id": "karachi:11"
+    },
+    {
+      "road_id": "KARACHI-R-019-REV",
+      "start_node_id": "karachi:11",
+      "end_node_id": "karachi:12"
+    },
+    {
+      "road_id": "KARACHI-R-020",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:07"
+    },
+    {
+      "road_id": "KARACHI-R-020-REV",
+      "start_node_id": "karachi:07",
+      "end_node_id": "karachi:10"
+    },
+    {
+      "road_id": "KARACHI-R-021",
+      "start_node_id": "karachi:07",
+      "end_node_id": "karachi:08"
+    },
+    {
+      "road_id": "KARACHI-R-021-REV",
+      "start_node_id": "karachi:08",
+      "end_node_id": "karachi:07"
+    },
+    {
+      "road_id": "KARACHI-R-022",
+      "start_node_id": "karachi:08",
+      "end_node_id": "karachi:09"
+    },
+    {
+      "road_id": "KARACHI-R-022-REV",
+      "start_node_id": "karachi:09",
+      "end_node_id": "karachi:08"
+    },
+    {
+      "road_id": "KARACHI-R-023",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:10"
+    },
+    {
+      "road_id": "KARACHI-R-023-REV",
+      "start_node_id": "karachi:10",
+      "end_node_id": "karachi:13"
+    },
+    {
+      "road_id": "KARACHI-R-024",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:18"
+    },
+    {
+      "road_id": "KARACHI-R-024-REV",
+      "start_node_id": "karachi:18",
+      "end_node_id": "karachi:13"
+    },
+    {
+      "road_id": "KARACHI-R-025",
+      "start_node_id": "karachi:18",
+      "end_node_id": "karachi:33"
+    },
+    {
+      "road_id": "KARACHI-R-025-REV",
+      "start_node_id": "karachi:33",
+      "end_node_id": "karachi:18"
+    },
+    {
+      "road_id": "KARACHI-R-026",
+      "start_node_id": "karachi:18",
+      "end_node_id": "karachi:32"
+    },
+    {
+      "road_id": "KARACHI-R-026-REV",
+      "start_node_id": "karachi:32",
+      "end_node_id": "karachi:18"
+    },
+    {
+      "road_id": "KARACHI-R-027",
+      "start_node_id": "karachi:32",
+      "end_node_id": "karachi:35"
+    },
+    {
+      "road_id": "KARACHI-R-027-REV",
+      "start_node_id": "karachi:35",
+      "end_node_id": "karachi:32"
+    },
+    {
+      "road_id": "KARACHI-R-028",
+      "start_node_id": "karachi:35",
+      "end_node_id": "karachi:36"
+    },
+    {
+      "road_id": "KARACHI-R-028-REV",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:35"
+    },
+    {
+      "road_id": "KARACHI-R-029",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:38"
+    },
+    {
+      "road_id": "KARACHI-R-029-REV",
+      "start_node_id": "karachi:38",
+      "end_node_id": "karachi:36"
+    },
+    {
+      "road_id": "KARACHI-R-030",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:26"
+    },
+    {
+      "road_id": "KARACHI-R-030-REV",
+      "start_node_id": "karachi:26",
+      "end_node_id": "karachi:36"
+    },
+    {
+      "road_id": "KARACHI-R-031",
+      "start_node_id": "karachi:36",
+      "end_node_id": "karachi:37"
+    },
+    {
+      "road_id": "KARACHI-R-031-REV",
+      "start_node_id": "karachi:37",
+      "end_node_id": "karachi:36"
+    },
+    {
+      "road_id": "KARACHI-R-032",
+      "start_node_id": "karachi:37",
+      "end_node_id": "karachi:27"
+    },
+    {
+      "road_id": "KARACHI-R-032-REV",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:37"
+    },
+    {
+      "road_id": "KARACHI-R-033",
+      "start_node_id": "karachi:37",
+      "end_node_id": "karachi:26"
+    },
+    {
+      "road_id": "KARACHI-R-033-REV",
+      "start_node_id": "karachi:26",
+      "end_node_id": "karachi:37"
+    },
+    {
+      "road_id": "KARACHI-R-034",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:28"
+    },
+    {
+      "road_id": "KARACHI-R-034-REV",
+      "start_node_id": "karachi:28",
+      "end_node_id": "karachi:27"
+    },
+    {
+      "road_id": "KARACHI-R-035",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:25"
+    },
+    {
+      "road_id": "KARACHI-R-035-REV",
+      "start_node_id": "karachi:25",
+      "end_node_id": "karachi:27"
+    },
+    {
+      "road_id": "KARACHI-R-036",
+      "start_node_id": "karachi:26",
+      "end_node_id": "karachi:29"
+    },
+    {
+      "road_id": "KARACHI-R-036-REV",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:26"
+    },
+    {
+      "road_id": "KARACHI-R-037",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:30"
+    },
+    {
+      "road_id": "KARACHI-R-037-REV",
+      "start_node_id": "karachi:30",
+      "end_node_id": "karachi:29"
+    },
+    {
+      "road_id": "KARACHI-R-038",
+      "start_node_id": "karachi:30",
+      "end_node_id": "karachi:28"
+    },
+    {
+      "road_id": "KARACHI-R-038-REV",
+      "start_node_id": "karachi:28",
+      "end_node_id": "karachi:30"
+    },
+    {
+      "road_id": "KARACHI-R-039",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:27"
+    },
+    {
+      "road_id": "KARACHI-R-039-REV",
+      "start_node_id": "karachi:27",
+      "end_node_id": "karachi:29"
+    },
+    {
+      "road_id": "KARACHI-R-040",
+      "start_node_id": "karachi:29",
+      "end_node_id": "karachi:31"
+    },
+    {
+      "road_id": "KARACHI-R-040-REV",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:29"
+    },
+    {
+      "road_id": "KARACHI-R-041",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:21"
+    },
+    {
+      "road_id": "KARACHI-R-041-REV",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:31"
+    },
+    {
+      "road_id": "KARACHI-R-042",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:22"
+    },
+    {
+      "road_id": "KARACHI-R-042-REV",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:31"
+    },
+    {
+      "road_id": "KARACHI-R-043",
+      "start_node_id": "karachi:31",
+      "end_node_id": "karachi:19"
+    },
+    {
+      "road_id": "KARACHI-R-043-REV",
+      "start_node_id": "karachi:19",
+      "end_node_id": "karachi:31"
+    },
+    {
+      "road_id": "KARACHI-R-044",
+      "start_node_id": "karachi:19",
+      "end_node_id": "karachi:23"
+    },
+    {
+      "road_id": "KARACHI-R-044-REV",
+      "start_node_id": "karachi:23",
+      "end_node_id": "karachi:19"
+    },
+    {
+      "road_id": "KARACHI-R-045",
+      "start_node_id": "karachi:23",
+      "end_node_id": "karachi:20"
+    },
+    {
+      "road_id": "KARACHI-R-045-REV",
+      "start_node_id": "karachi:20",
+      "end_node_id": "karachi:23"
+    },
+    {
+      "road_id": "KARACHI-R-046",
+      "start_node_id": "karachi:20",
+      "end_node_id": "karachi:21"
+    },
+    {
+      "road_id": "KARACHI-R-046-REV",
+      "start_node_id": "karachi:21",
+      "end_node_id": "karachi:20"
+    },
+    {
+      "road_id": "KARACHI-R-047",
+      "start_node_id": "karachi:19",
+      "end_node_id": "karachi:24"
+    },
+    {
+      "road_id": "KARACHI-R-047-REV",
+      "start_node_id": "karachi:24",
+      "end_node_id": "karachi:19"
+    },
+    {
+      "road_id": "KARACHI-R-048",
+      "start_node_id": "karachi:16",
+      "end_node_id": "karachi:34"
+    },
+    {
+      "road_id": "KARACHI-R-048-REV",
+      "start_node_id": "karachi:34",
+      "end_node_id": "karachi:16"
+    },
+    {
+      "road_id": "KARACHI-R-049",
+      "start_node_id": "karachi:34",
+      "end_node_id": "karachi:33"
+    },
+    {
+      "road_id": "KARACHI-R-049-REV",
+      "start_node_id": "karachi:33",
+      "end_node_id": "karachi:34"
+    },
+    {
+      "road_id": "KARACHI-R-050",
+      "start_node_id": "karachi:33",
+      "end_node_id": "karachi:39"
+    },
+    {
+      "road_id": "KARACHI-R-050-REV",
+      "start_node_id": "karachi:39",
+      "end_node_id": "karachi:33"
+    },
+    {
+      "road_id": "KARACHI-R-051",
+      "start_node_id": "karachi:39",
+      "end_node_id": "karachi:13"
+    },
+    {
+      "road_id": "KARACHI-R-051-REV",
+      "start_node_id": "karachi:13",
+      "end_node_id": "karachi:39"
+    },
+    {
+      "road_id": "KARACHI-R-052",
+      "start_node_id": "karachi:39",
+      "end_node_id": "karachi:40"
+    },
+    {
+      "road_id": "KARACHI-R-052-REV",
+      "start_node_id": "karachi:40",
+      "end_node_id": "karachi:39"
+    },
+    {
+      "road_id": "KARACHI-R-053",
+      "start_node_id": "karachi:40",
+      "end_node_id": "karachi:14"
+    },
+    {
+      "road_id": "KARACHI-R-053-REV",
+      "start_node_id": "karachi:14",
+      "end_node_id": "karachi:40"
+    },
+    {
+      "road_id": "KARACHI-R-054",
+      "start_node_id": "karachi:20",
+      "end_node_id": "karachi:22"
+    },
+    {
+      "road_id": "KARACHI-R-054-REV",
+      "start_node_id": "karachi:22",
+      "end_node_id": "karachi:20"
+    }
+  ]
+}

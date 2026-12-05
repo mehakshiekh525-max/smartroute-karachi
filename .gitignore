@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+data/raw/*.osm.pbf
+data/raw/*original.graphml
+
+data/raw/*.osm.pbf
+data/raw/*original.graphml
+data/processed/karachi_custom_roads.graphml

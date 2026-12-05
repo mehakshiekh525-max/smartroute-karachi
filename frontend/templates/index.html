@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f7f5">
+  <title>SmartRoute Karachi | Route Intelligence</title>
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=gis-light-2026-12-03">
+  <script src="https://unpkg.com/maplibre-gl@5.6.2/dist/maplibre-gl.js" defer></script>
+  <script src="{{ url_for('static', filename='app.js') }}?v=gis-light-2026-12-03" defer></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-nav="dashboard" aria-label="SmartRoute Karachi dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5.25 7 13 7 13s7-7.75 7-13a7 7 0 0 0-7-7Zm0 10.5A3.5 3.5 0 1 1 12 5a3.5 3.5 0 0 1 0 7.5Z"/></svg>
+        </span>
+        <span class="brand-copy"><strong>SmartRoute</strong><small>KARACHI</small></span>
+      </a>
+
+      <div class="nav-caption">WORKSPACE</div>
+      <nav class="nav" aria-label="Primary navigation">
+        <button class="nav-item active" type="button" data-nav="dashboard"><span class="nav-icon">⌂</span>Dashboard</button>
+        <button class="nav-item" type="button" data-nav="planner"><span class="nav-icon">↗</span>Route Planner</button>
+        <button class="nav-item" type="button" data-nav="network"><span class="nav-icon">⌘</span>Road Network</button>
+        <button class="nav-item" type="button" data-nav="closures"><span class="nav-icon warning-icon">⊘</span>Road Closures<span class="nav-count" id="navClosureCount">0</span></button>
+        <div class="nav-caption nav-caption-spaced">INTELLIGENCE</div>
+        <button class="nav-item" type="button" data-nav="algorithms"><span class="nav-icon">✳</span>AI Algorithms</button>
+        <button class="nav-item" type="button" data-nav="visualizer"><span class="nav-icon">◉</span>Algorithm Visualizer</button>
+        <button class="nav-item" type="button" data-nav="comparison"><span class="nav-icon">▥</span>Comparison</button>
+        <button class="nav-item" type="button" data-nav="about"><span class="nav-icon">ⓘ</span>About Project</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <div class="engine-status"><span class="status-dot"></span><span><strong>Python engine</strong><small>Ready for simulation</small></span></div>
+        <div class="profile-card"><span class="avatar">K</span><span><strong>Karachi network</strong><small>Academic demo</small></span></div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" type="button" aria-label="Toggle navigation" aria-expanded="true">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="page-heading"><p class="eyebrow">SMART TRANSPORTATION SYSTEM</p><h1 id="pageTitle">Karachi overview</h1></div>
+        <div class="topbar-actions">
+          <span class="simulation-chip"><span></span> OSM road graph</span>
+          <button class="icon-button" id="refreshButton" type="button" aria-label="Refresh dashboard" title="Refresh dashboard">
+            <svg viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="page-view active" id="dashboardView">
+          <div class="welcome-row">
+            <div><p class="eyebrow">KARACHI · ROUTE INTELLIGENCE</p><h2>Move through the city<br><span>with more clarity.</span></h2><p class="muted-copy">Explore a curated OpenStreetMap road network and see how route choices change as roads close.</p></div>
+            <button type="button" class="button button-outline" data-nav="planner"><span>Plan a route</span><span aria-hidden="true">↗</span></button>
+          </div>
+
+          <div class="stat-grid">
+            <article class="stat-card"><span class="stat-icon green">⌖</span><div><span class="stat-label">Mapped locations</span><strong id="locationCount">—</strong><small>Across Karachi areas</small></div></article>
+            <article class="stat-card"><span class="stat-icon blue">⌁</span><div><span class="stat-label">Road connections</span><strong id="roadCount">—</strong><small>Selected OSM segments</small></div></article>
+            <article class="stat-card"><span class="stat-icon orange">↗</span><div><span class="stat-label">Available routes</span><strong id="availableCount">—</strong><small>Between selected points</small></div></article>
+            <article class="stat-card"><span class="stat-icon red">⊘</span><div><span class="stat-label">Active closures</span><strong id="activeCount">0</strong><small id="closureStatHint">All roads available</small></div></article>
+          </div>
+
+          <div class="dashboard-grid">
+            <section class="surface map-card">
+              <div class="card-heading map-heading">
+                <div><p class="eyebrow">NETWORK VIEW</p><h3>Karachi road map</h3></div>
+                <span class="simulated-tag"><span></span> OSM landmark coordinates</span>
+              </div>
+              <div class="map-frame">
+                <div class="network-map" data-map aria-label="Interactive road network of Karachi" role="img"></div>
+                <div class="map-status" data-map-status hidden></div>
+                <div class="map-controls">
+                  <button type="button" data-map-control="mode" aria-label="Switch to 2D view">2D</button>
+                  <button type="button" data-map-control="zoom-in" aria-label="Zoom in">+</button>
+                  <button type="button" data-map-control="zoom-out" aria-label="Zoom out">−</button>
+                  <button type="button" data-map-control="reset" aria-label="Reset camera">⌖</button>
+                  <button type="button" data-map-control="rotate" aria-label="Rotate map">↻</button>
+                  <button type="button" data-map-control="tilt" aria-label="Tilt camera">◢</button>
+                </div>
+              </div>
+              <div class="map-footer">
+                <div class="map-legend">
+                  <span><i class="legend-line route"></i>Selected route</span>
+                  <span><i class="legend-line alt"></i>Alternative</span>
+                  <span><i class="legend-line closed"></i>Closed road</span>
+                  <span><i class="legend-dot explored"></i>Explored</span>
+                  <span><i class="legend-line motorway"></i>Motorway</span>
+                  <span><i class="legend-line highway"></i>National highway</span>
+                  <span><i class="legend-line arterial"></i>Arterial</span>
+                  <span><i class="legend-line local"></i>Local road</span>
+                  <span><i class="legend-dot ai-node"></i>AI node</span>
+                </div>
+                <span class="map-hint">Cached corridor geometry · schematic AI edges are clearly limited · travel estimates only</span>
+              </div>
+            </section>
+
+            <aside class="dashboard-side">
+              <section class="surface route-control-card">
+                <div class="card-heading"><div><p class="eyebrow">QUICK PLANNER</p><h3>Find a route</h3></div><span class="heading-mark">↗</span></div>
+                <label class="select-label" for="dashboardStart">Starting point</label>
+                <select class="form-select" id="dashboardStart"></select>
+                <div class="route-connector"><span></span></div>
+                <label class="select-label" for="dashboardDestination">Destination</label>
+                <select class="form-select" id="dashboardDestination"></select>
+                <div class="algorithm-select-row"><label for="dashboardAlgorithm">Search method</label><select class="form-select compact" id="dashboardAlgorithm"></select></div>
+                <button class="button button-primary full-button" type="button" data-find-route>Start Search <span>→</span></button>
+                <div class="search-playback" data-playback-controls aria-label="Search playback controls">
+                  <div class="playback-buttons">
+                    <button type="button" data-playback="previous" title="Previous step" aria-label="Previous step">‹</button>
+                    <button type="button" data-playback="pause">Pause</button>
+                    <button type="button" data-playback="resume">Resume</button>
+                    <button type="button" data-playback="next" title="Next step" aria-label="Next step">›</button>
+                    <button type="button" data-playback="reset">Reset</button>
+                  </div>
+                  <label class="speed-control">Speed
+                    <select data-playback-speed aria-label="Playback speed">
+                      <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+                    </select>
+                  </label>
+                  <div class="playback-status"><span id="dashboardSearchStatus">Ready to search</span><span id="dashboardStepCount">0 / 0</span></div>
+                </div>
+                <div class="control-foot"><span class="status-dot"></span>Closures are applied to every search</div>
+              </section>
+              <section class="surface closure-summary-card">
+                <div class="inline-card-heading"><div><p class="eyebrow">ROAD STATUS</p><h3>Active closures</h3></div><button type="button" class="text-button" data-nav="closures">Manage <span>→</span></button></div>
+                <div id="dashboardClosures" class="closure-preview"><p class="empty-note">No roads are currently closed.</p></div>
+              </section>
+            </aside>
+          </div>
+          <section class="surface route-results-panel">
+            <div class="inline-card-heading"><div><p class="eyebrow">ROUTE OPTIONS</p><h3>Recommended alternatives</h3></div><span class="muted-copy compact-copy" id="dashboardRouteNote">Choose locations to compare valid paths.</span></div>
+            <div class="route-cards" id="dashboardRoutes"><div class="empty-state">Your route options will appear here.</div></div>
+          </section>
+        </section>
+
+        <section class="page-view" id="plannerView">
+          <div class="page-intro"><div><p class="eyebrow">ROUTE PLANNER</p><h2>Compare meaningful alternatives</h2><p>Routes follow the selected, directed OpenStreetMap road segments.</p></div></div>
+          <section class="surface planner-toolbar">
+            <div class="field-group"><label for="plannerStart">Start location</label><select class="form-select" id="plannerStart"></select></div>
+            <button class="swap-button" id="swapLocations" type="button" aria-label="Swap start and destination">⇄</button>
+            <div class="field-group"><label for="plannerDestination">Destination</label><select class="form-select" id="plannerDestination"></select></div>
+            <div class="field-group"><label for="plannerAlgorithm">Search algorithm</label><select class="form-select" id="plannerAlgorithm"></select></div>
+            <button class="button button-primary planner-submit" type="button" data-find-route>Start Search <span>→</span></button>
+          </section>
+          <section class="surface playback-bar" data-playback-controls aria-label="Search playback controls">
+            <div class="playback-buttons">
+              <button type="button" data-playback="previous">← Previous</button>
+              <button type="button" data-playback="pause">Pause</button>
+              <button type="button" data-playback="resume">Resume</button>
+              <button type="button" data-playback="next">Next Step →</button>
+              <button type="button" data-playback="reset">Reset</button>
+            </div>
+            <label class="speed-control">Playback speed
+              <select data-playback-speed aria-label="Playback speed">
+                <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+              </select>
+            </label>
+            <span class="playback-status"><span id="plannerSearchStatus">Ready to search</span><span id="plannerStepCount">0 / 0</span></span>
+          </section>
+          <section class="surface map-card planner-map-card">
+            <div class="card-heading map-heading"><div><p class="eyebrow">LIVE ROUTE VIEW</p><h3>Selected route and network</h3></div><span class="simulated-tag"><span></span> OSM geometry · estimates</span></div>
+            <div class="map-frame planner-map-frame">
+              <div class="network-map" data-map aria-label="Interactive Karachi road network" role="img"></div>
+              <div class="map-status" data-map-status hidden></div>
+              <div class="map-controls">
+                <button type="button" data-map-control="mode" aria-label="Switch to 2D view">2D</button>
+                <button type="button" data-map-control="zoom-in" aria-label="Zoom in">+</button>
+                <button type="button" data-map-control="zoom-out" aria-label="Zoom out">−</button>
+                <button type="button" data-map-control="reset" aria-label="Reset camera">⌖</button>
+                <button type="button" data-map-control="rotate" aria-label="Rotate map">↻</button>
+                <button type="button" data-map-control="tilt" aria-label="Tilt camera">◢</button>
+              </div>
+            </div>
+            <div class="map-footer"><div class="map-legend"><span><i class="legend-line route"></i>Selected route</span><span><i class="legend-line alt"></i>Alternative</span><span><i class="legend-line closed"></i>Closed</span><span><i class="legend-dot explored"></i>Search expanded</span></div><span class="map-hint">© OpenStreetMap contributors · ODbL</span></div>
+          </section>
+          <section class="surface route-results-panel">
+            <div class="inline-card-heading"><div><p class="eyebrow">UP TO THREE DISTINCT PATHS</p><h3>Route alternatives</h3></div><span class="muted-copy compact-copy" id="plannerRouteNote">Select any card to highlight it.</span></div>
+            <div class="route-cards" id="plannerRoutes"><div class="empty-state">Calculate a route to see alternatives.</div></div>
+          </section>
+        </section>
+
+        <section class="page-view" id="networkView">
+          <div class="page-intro"><div><p class="eyebrow">CUSTOM OSM ROAD NETWORK</p><h2>Explore the connections</h2><p>Road geometry and lengths come from OpenStreetMap; travel time and cost are documented estimates.</p></div><div class="network-count-chip" id="networkSummary">Loading network…</div></div>
+          <section class="surface network-tools"><div class="search-box"><span>⌕</span><input id="networkSearch" type="search" placeholder="Search a road name, class, or segment ID…" aria-label="Search OSM road segments"></div><span class="table-note">OSM lengths; estimated time and cost.</span></section>
+          <section class="surface table-surface"><div class="table-scroll"><table><thead><tr><th>ROAD ID</th><th>CONNECTION</th><th>DISTANCE</th><th>EST. TIME</th><th>EST. COST</th><th>STATUS</th></tr></thead><tbody id="networkRows"></tbody></table></div></section>
+        </section>
+
+        <section class="page-view" id="closuresView">
+          <div class="page-intro"><div><p class="eyebrow">SIMULATION CONTROL</p><h2>Road closure manager</h2><p>Apply multiple closures at once. They remain active until reopened or the simulation is reset.</p></div><span class="active-closure-badge"><span class="warning-dot"></span><strong id="closurePageCount">0</strong> active</span></div>
+          <div class="closure-layout">
+            <section class="surface closure-control">
+              <div class="card-heading"><div><p class="eyebrow">NETWORK OPERATIONS</p><h3>Manage road status</h3></div><span class="heading-mark warning-mark">⊘</span></div>
+              <label class="select-label" for="closureRoads">Select one or more road connections</label>
+              <select id="closureRoads" class="form-select multi-select" multiple size="12" aria-describedby="multiSelectHint"></select>
+              <div id="multiSelectHint" class="field-help">Use Ctrl or Shift while clicking to select multiple roads.</div>
+              <div class="closure-actions">
+                <button class="button button-warning" type="button" data-closure-operation="close">Close selected roads</button>
+                <button class="button button-outline" type="button" data-closure-operation="open">Reopen selected roads</button>
+                <button class="button button-quiet" type="button" data-closure-operation="open_all">Reopen all roads</button>
+              </div>
+              <div class="reset-row"><span>Clear all simulated closure state.</span><button type="button" class="text-button reset-button" data-closure-operation="reset">Reset simulation</button></div>
+            </section>
+            <section class="surface active-closure-list-card"><div class="inline-card-heading"><div><p class="eyebrow">CURRENT NETWORK STATE</p><h3>Closed roads</h3></div><span class="counter-pill" id="closedRoadPill">0</span></div><div id="activeClosures" class="active-closures-list"><p class="empty-note">No active closures.</p></div></section>
+          </div>
+          <section class="surface map-card closure-map-card"><div class="card-heading"><div><p class="eyebrow">NETWORK OVERVIEW</p><h3>Closure impact</h3></div><span class="map-hint">Closed connections are marked in red</span></div><div class="map-frame compact-map"><div class="network-map" data-map aria-label="Interactive road network showing closed roads" role="img"></div><div class="map-status" data-map-status hidden></div><div class="map-controls"><button type="button" data-map-control="mode" aria-label="Switch to 2D view">2D</button><button type="button" data-map-control="zoom-in" aria-label="Zoom in">+</button><button type="button" data-map-control="zoom-out" aria-label="Zoom out">−</button><button type="button" data-map-control="reset" aria-label="Reset camera">⌖</button><button type="button" data-map-control="rotate" aria-label="Rotate map">↻</button><button type="button" data-map-control="tilt" aria-label="Tilt camera">◢</button></div></div></section>
+        </section>
+
+        <section class="page-view" id="algorithmsView">
+          <div class="page-intro"><div><p class="eyebrow">SEARCH METHODS</p><h2>AI algorithms</h2><p>Classic graph-search methods implemented directly in Python and evaluated on the same directed OSM road graph.</p></div></div>
+          <div class="algorithm-cards" id="algorithmCards"><div class="loading-note">Loading algorithm details…</div></div>
+          <section class="surface heuristic-note"><span class="note-icon">i</span><div><strong>How does A* estimate the remaining route?</strong><p id="heuristicText">A* uses great-circle distance, or that distance divided by the maximum assumed speed for time. Estimated cost uses h(n) = 0.</p></div></section>
+        </section>
+
+        <section class="page-view" id="visualizerView">
+          <div class="page-intro"><div><p class="eyebrow">SEARCH TRACE</p><h2>Algorithm visualizer</h2><p>Inspect the actual expansion and discovery events emitted by the selected search.</p></div></div>
+          <section class="surface planner-toolbar visualizer-toolbar">
+            <div class="field-group"><label for="visualizerStart">Start</label><select class="form-select" id="visualizerStart"></select></div>
+            <div class="field-group"><label for="visualizerDestination">Destination</label><select class="form-select" id="visualizerDestination"></select></div>
+            <div class="field-group"><label for="visualizerAlgorithm">Algorithm</label><select class="form-select" id="visualizerAlgorithm"></select></div>
+            <button class="button button-primary" type="button" id="runVisualizer">Start Search <span>→</span></button>
+          </section>
+          <section class="surface playback-bar" data-playback-controls aria-label="Search playback controls">
+            <div class="playback-buttons">
+              <button type="button" data-playback="previous">← Previous</button>
+              <button type="button" data-playback="pause">Pause</button>
+              <button type="button" data-playback="resume">Resume</button>
+              <button type="button" data-playback="next">Next Step →</button>
+              <button type="button" data-playback="reset">Reset</button>
+            </div>
+            <label class="speed-control">Playback speed
+              <select data-playback-speed aria-label="Playback speed">
+                <option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="1.5">1.5×</option><option value="2">2×</option>
+              </select>
+            </label>
+            <span class="playback-status"><span id="visualizerSearchStatus">Ready to search</span><span id="visualizerStepCount">0 / 0</span></span>
+          </section>
+          <section class="surface explanation-panel" aria-live="polite">
+            <span class="explanation-symbol" id="explanationSymbol">AI</span>
+            <div class="explanation-copy"><p class="eyebrow" id="currentStepLabel">SEARCH READY</p><strong id="stepExplanation">Choose an algorithm and start a search to see its decisions.</strong><span id="stepCostDetails">Cost and heuristic values will appear here when available.</span></div>
+            <span class="explanation-step" id="currentStepNumber">—</span>
+          </section>
+          <section class="surface report-section">
+            <div class="inline-card-heading"><div><p class="eyebrow">NODE VISIT REPORT</p><h3>Search run statistics</h3></div><span class="report-caption" id="reportCaption">Run a search to generate a report.</span></div>
+            <div class="report-grid" id="visitReportGrid"><div class="report-placeholder">Accurate node and route statistics will appear here.</div></div>
+          </section>
+          <div class="visualizer-layout">
+            <section class="surface map-card">
+              <div class="card-heading"><div><p class="eyebrow">LIVE SEARCH MAP</p><h3>Node-by-node exploration</h3></div><span class="simulated-tag"><span></span> Trace synchronized</span></div>
+              <div class="map-frame">
+                <div class="network-map" data-map data-map-focus-trace aria-label="Search algorithm exploration graph" role="img"></div>
+                <div class="map-status" data-map-status hidden></div>
+                <div class="map-controls">
+                  <button type="button" data-map-control="mode" aria-label="Switch to 2D view">2D</button>
+                  <button type="button" data-map-control="zoom-in" aria-label="Zoom in">+</button>
+                  <button type="button" data-map-control="zoom-out" aria-label="Zoom out">−</button>
+                  <button type="button" data-map-control="reset" aria-label="Reset camera">⌖</button>
+                  <button type="button" data-map-control="rotate" aria-label="Rotate map">↻</button>
+                  <button type="button" data-map-control="tilt" aria-label="Tilt camera">◢</button>
+                </div>
+              </div>
+              <div class="map-footer search-legend">
+                <span><i class="legend-node unvisited"></i>Unvisited</span><span><i class="legend-node frontier"></i>Discovered / frontier</span>
+                <span><i class="legend-node current"></i>Current</span><span><i class="legend-node visited"></i>Expanded</span>
+                <span><i class="legend-node final"></i>Final route</span><span><i class="legend-line closed"></i>Closed road</span>
+              </div>
+            </section>
+            <section class="surface trace-card">
+              <div class="inline-card-heading"><div><p class="eyebrow">CHRONOLOGICAL TRACE</p><h3>Search activity</h3></div><span class="counter-pill" id="traceCount">0</span></div>
+              <div class="timeline-scroll"><table class="timeline-table"><thead><tr><th>STEP</th><th>CURRENT NODE</th><th>ACTION</th><th>STATUS</th></tr></thead><tbody id="timelineRows"><tr><td colspan="4" class="empty-table">Start a search to load actual trace events.</td></tr></tbody></table></div>
+            </section>
+          </div>
+          <section class="surface chart-section">
+            <div class="inline-card-heading">
+              <div><p class="eyebrow">SAME ROUTE · SAME CLOSURES</p><h3>Compare search behavior</h3></div>
+              <button type="button" class="button button-outline" id="runVisualizerComparison">Compare all five <span>↗</span></button>
+            </div>
+            <p class="chart-context" id="visualizerComparisonContext">Run a comparison to chart the five algorithms on the current query.</p>
+            <div class="comparison-charts" id="visualizerCharts"><div class="chart-empty">Run the comparison to generate measured node and timing charts.</div></div>
+          </section>
+        </section>
+
+        <section class="page-view" id="comparisonView">
+          <div class="page-intro"><div><p class="eyebrow">PERFORMANCE ANALYSIS</p><h2>Algorithm comparison</h2><p>Compare path quality and expansion counts for a shared start, destination, and closure state.</p></div></div>
+          <section class="surface planner-toolbar comparison-toolbar">
+            <div class="field-group"><label for="compareStart">Start</label><select class="form-select" id="compareStart"></select></div>
+            <div class="field-group"><label for="compareDestination">Destination</label><select class="form-select" id="compareDestination"></select></div>
+            <button class="button button-primary" type="button" id="runComparison">Compare algorithms <span>→</span></button>
+          </section>
+          <section class="surface chart-section">
+            <div class="inline-card-heading"><div><p class="eyebrow">MEASURED SEARCH STATISTICS</p><h3>Algorithm performance charts</h3></div></div>
+            <p class="chart-context" id="comparisonContext">All algorithms use the same selected route and active road closures.</p>
+            <div class="comparison-charts" id="comparisonCharts"><div class="chart-empty">Run a comparison to generate measured charts.</div></div>
+          </section>
+          <section class="surface comparison-surface"><div class="table-scroll"><table><thead><tr><th>ALGORITHM</th><th>PATH DISTANCE</th><th>EST. TIME</th><th>EST. COST</th><th>ROAD SEGMENTS</th><th>EXPANDED NODES</th><th>PATH</th></tr></thead><tbody id="comparisonRows"><tr><td colspan="7" class="empty-table">Run a comparison to see results.</td></tr></tbody></table></div></section>
+          <p class="comparison-footnote">All methods respect active closures. BFS and DFS prioritize traversal structure, not the lowest weighted travel cost.</p>
+        </section>
+
+        <section class="page-view" id="aboutView">
+          <div class="page-intro"><div><p class="eyebrow">PROJECT NOTES</p><h2>About SmartRoute Karachi</h2><p>A transparent, interactive demonstration of intelligent route search.</p></div></div>
+          <div class="about-grid">
+            <section class="surface about-card about-lead"><span class="about-symbol">⌖</span><p class="eyebrow">ACADEMIC ROUTE DEMO</p><h3>Understand the search.<br>Not live navigation.</h3><p>This project demonstrates how search algorithms respond to route choices and closures on a selected OpenStreetMap road graph.</p></section>
+            <section class="surface about-card"><span class="about-number">01</span><h3>OSM roads, estimated metrics</h3><p>Road geometry, direction and segment lengths come from OpenStreetMap. Landmark coordinates are snapped to nearby drivable roads; travel times and PKR costs are documented estimates, not live traffic or verified navigation data.</p></section>
+            <section class="surface about-card"><span class="about-number">02</span><h3>Python search engine</h3><p>BFS, DFS, Uniform Cost Search, Greedy Best-First Search and A* are implemented in a Python graph module separate from the Flask interface.</p></section>
+            <section class="surface about-card"><span class="about-number">03</span><h3>Closure-aware paths</h3><p>Every closure operation updates the shared graph state. Search and route alternatives respect one-way streets and use only currently open road segments; disconnected requests return an explicit no-route result.</p></section>
+            <section class="surface about-card"><span class="about-number">04</span><h3>Admissible A*</h3><p>A* uses great-circle distance and a maximum-speed lower bound for distance and time objectives. The estimated-cost objective uses h(n)=0.</p></section>
+          </div>
+          <div class="disclaimer-banner"><span>!</span><p><strong>Not a navigation service.</strong> Do not use this academic simulation for real-world travel decisions, live traffic assessment, GPS positioning, or emergency routing.</p></div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
